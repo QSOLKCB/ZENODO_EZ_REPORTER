@@ -10,8 +10,8 @@ export function showRankings(get,store){
  }
  const status=get("ranking-status");if(status)status.textContent=store.persistent()?"Local browser scores · not independently verified":"Session-only scores · storage unavailable";
 }
-export function createCollection(game,get){
- const store=createScoreStore(localStorageOrNull()),effects=createEffects(),music=createMusic({game,button:get("music")});
+export function createCollection(game,get,{storage=localStorageOrNull(),host=window,makeAudio}={}){
+ const store=createScoreStore(storage),effects=createEffects(),music=createMusic({game,button:get("music"),makeAudio});
  const cert=get("certificate"),print=get("print-certificate");let last=null;
  function reset(){effects.reset();last=null;cert.hidden=true;print.disabled=true;music.sync(false);}
  function observe(prev,next){
@@ -21,10 +21,10 @@ export function createCollection(game,get){
    if(!result)return;
    last=result;store.record(result);get("certificate-result").textContent=certificateText(result);cert.hidden=false;print.disabled=false;showRankings(get,store);
  }
- print.addEventListener("click",()=>{if(last)window.print();});
+ print.addEventListener("click",()=>{if(last)host.print();});
  get("clear-rankings").addEventListener("click",()=>{store.clear();showRankings(get,store);});
- window.addEventListener("pageshow",()=>showRankings(get,store));
- window.addEventListener("storage",()=>showRankings(get,store));
+ host.addEventListener("pageshow",()=>showRankings(get,store));
+ host.addEventListener("storage",()=>showRankings(get,store));
  showRankings(get,store);reset();
  return {reset,observe,sync:music.sync,paint(ctx,tick){for(const p of effects.sample(tick)){ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,p.size,p.size);}}};
 }

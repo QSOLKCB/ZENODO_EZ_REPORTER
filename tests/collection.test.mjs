@@ -1,5 +1,6 @@
 import {test,expect} from "bun:test";
 import {SCORE_KEY,validRecord,resultFor,normalizeScores,insertScore,createScoreStore,certificateText} from "../arcade/scores.mjs";
+import {createCollection} from "../arcade/collection.mjs";
 import {createEffects} from "../arcade/effects.mjs";
 import {composeTrack,createMusic} from "../arcade/music.mjs";
 import {DEFAULT,GUARANTEED,initialGame,start,pause,rewrite,stepGame} from "../arcade/pencil-pusher/model.mjs";
@@ -55,4 +56,19 @@ test("music is opt-in and a single loop follows pause resume mute",async()=>{
 test("pending audio activation cannot start music after pause",async()=>{
  const f=audioFixture();let release;f.audio.resume=()=>new Promise(resolve=>{release=resolve;});const m=createMusic({game:"pencil-pusher",button:f.button,makeAudio:()=>f.audio});
  m.sync(true);const pending=m.toggle();m.sync(false);release();await pending;expect(f.calls.start).toBe(0);m.sync(true);expect(f.calls.start).toBe(1);m.sync(false);
+});
+
+test("collection controller records a win once, prints only current certificate and resets",()=>{
+ const data=new Map(),calls={write:0,print:0},storage={getItem:k=>data.get(k)??null,setItem:(k,v)=>{calls.write++;data.set(k,v);},removeItem:k=>data.delete(k)};
+ const els=new Map(),get=id=>{if(!els.has(id))els.set(id,{textContent:"",hidden:false,disabled:false,events:{},setAttribute(){},addEventListener(n,fn){this.events[n]=fn;}});return els.get(id);};
+ const host={print(){calls.print++;},addEventListener(){}};
+ const c=createCollection("pencil-pusher",get,{storage,host});
+ expect(get("certificate").hidden).toBe(true);get("print-certificate").events.click();expect(calls.print).toBe(0);
+ const before=start(rewrite(pause(start(initialGame())),GUARANTEED)),after=stepGame(before);
+ c.observe(before,after);c.observe(before,after);
+ expect(calls.write).toBe(1);expect(get("certificate").hidden).toBe(false);expect(get("certificate-result").textContent.includes("REWRITTEN CONDITIONS")).toBe(true);
+ expect(get("rank-executive").textContent.includes("1 ticks")).toBe(true);expect(get("rank-empirical").textContent).toBe("No local victories yet.");
+ get("print-certificate").events.click();expect(calls.print).toBe(1);
+ get("clear-rankings").events.click();expect(data.has(SCORE_KEY)).toBe(false);expect(get("certificate").hidden).toBe(false);
+ c.reset();expect(get("certificate").hidden).toBe(true);get("print-certificate").events.click();expect(calls.print).toBe(1);
 });
