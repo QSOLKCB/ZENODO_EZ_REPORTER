@@ -20,7 +20,7 @@ function update(){const before=state;state=stepGame(state,{x:Number(held("right"
 function loop(t){raf=0;if(!eligible())return;if(last===null)last=t;acc+=Math.min(100,Math.max(0,t-last));last=t;let steps=0;while(acc>=tickMs&&steps<6&&eligible()){update();acc-=tickMs;steps++;}if(steps===6&&acc>=tickMs)acc=0;draw();schedule();}
 function rect(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(Math.round(x),Math.round(y),w,h);}
 function label(s,x,y,color,size=10){ctx.fillStyle=color;ctx.font="bold "+size+"px monospace";ctx.textAlign="center";ctx.fillText(s,x,y);ctx.textAlign="start";}
-function fileSprite(x,y,kind){const color=kind==="zip"?"#ffcb72":"#64f4e5";rect(x-19,y-13,38,26,"#080c15");rect(x-18,y-12,36,24,color);rect(x-15,y-9,30,18,"#283045");label(kind==="zip"?".ZIP":".MD",x,y+3,color);if(kind==="zip"){rect(x+13,y-8,2,12,color);rect(x+11,y-3,5,2,color);}}
+function fileSprite(x,y,kind){const color=kind==="zip"?"#ffcb72":kind==="converted"?"#8df0a6":"#64f4e5";rect(x-19,y-13,38,26,"#080c15");rect(x-18,y-12,36,24,color);rect(x-15,y-9,30,18,"#283045");label(kind==="zip"?".ZIP":".MD",x,y+3,color);if(kind==="zip"){rect(x+13,y-8,2,12,color);rect(x+11,y-3,5,2,color);}}
 function paint(){
   rect(0,0,W,H,"#111728");
   for(let i=0;i<LANES.length;i++){const x=LANES[i];rect(x-49,0,98,H,"#1c2437");for(let y=0;y<H;y+=16)rect(x-48,y,96,1,"#303a50");rect(x-49,0,2,H,"#555477");rect(x+47,0,2,H,"#555477");label("LANE "+(i+1),x,12,"#ada5c4",9);}

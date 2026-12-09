@@ -56,12 +56,12 @@ export function stepGame(s,input={}){
   const kept=[];
   let used=false;
   for(const p of files){
-    if(hit&&!used&&withinRange2D(n.body,p,24*S)){
+    if(hit&&!used&&p.kind!=="converted"&&withinRange2D(n.body,p,24*S)){
       used=true;
-      if(p.kind==="zip"){n.converted++;continue;}
+      if(p.kind==="zip"){n.converted++;kept.push({...p,kind:"converted"});continue;}
       n.misses++;continue;
     }
-    if(p.y<20*S){if(p.kind==="zip")n.misses++;else n.protected++;continue;}
+    if(p.y<20*S){if(p.kind==="zip")n.misses++;else if(p.kind==="md")n.protected++;continue;}
     kept.push(p);
   }
   n.files=kept;
