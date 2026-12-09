@@ -170,3 +170,7 @@ An Easter egg hides inside the decorative quantum core: activate it seven times,
 ## PENCIL PUSHER™ (EZR-008 / v1.3.0 candidate)
 
 [Play the fictional conveyor cartridge](arcade/pencil-pusher/). Convert eight invented ZIP cards into Markdown while protecting existing Markdown, then confront a ZIP containing only Markdown. Pause to open Executive Override™ and rewrite the starting conditions; Guaranteed Victory™ sets a zero conversion goal and pre-approves the boss. Resume to win on the next tick. Rewritten results are explicitly labelled, and resetting restores original rules. See [game contract](docs/PENCIL_PUSHER.md). No real files or external services.
+
+## PHOSPHOR OVERDRIVE™ (EZR-009 / v1.4.0 candidate)
+
+Both arcade games offer native pixels, flat CRT and curved CRT display modes. The existing pinned Three.js r180 renders a presentation-only CanvasTexture through an original shader: scanlines, RGB phosphor mask, subtle neighbour glow and vignette. Curved mode maps pointer aim through the same warp; keyboard/touch controls and simulation models remain unchanged. WebGL failure falls back to native pixels. See [display contract](docs/CRT.md). No additional dependencies.
