@@ -21,7 +21,7 @@ function fixture(slug,api){
   Object.assign(canvas,{width:480,height:270,getContext:()=>new Proxy({},{get:(o,k)=>o[k]??(()=>{})})});
   const document=Object.assign(new Target(),{getElementById:get,querySelectorAll:()=>[],hasFocus:()=>true});
   const window=new Target(),pending=new Map();let serial=0,clock=0;
-  const deps={...motion,...api,FrameGate,createSound2D,createCRTDisplay:()=>({present(){},mapPoint(u,v){return {u,v};}}),document,window,HTMLButtonElement:Button,requestAnimationFrame:fn=>{pending.set(++serial,fn);return serial;},cancelAnimationFrame:id=>pending.delete(id)};
+  const deps={...motion,...api,FrameGate,createSound2D,createCRTDisplay:()=>({present(){},mapPoint(u,v){return {u,v};}}),createCollection:()=>({sync(){},reset(){},observe(){},paint(){}}),document,window,HTMLButtonElement:Button,requestAnimationFrame:fn=>{pending.set(++serial,fn);return serial;},cancelAnimationFrame:id=>pending.delete(id)};
   const state=new Function(...Object.keys(deps),source.replace(/^import .*;\n/gm,"")+"\nreturn ()=>state;")(...Object.values(deps));
   function tick(n=1){for(let i=0;i<n;i++){clock+=17;const jobs=[...pending.values()];pending.clear();for(const fn of jobs)fn(clock);}}
   get("play").emit("click");tick(2);

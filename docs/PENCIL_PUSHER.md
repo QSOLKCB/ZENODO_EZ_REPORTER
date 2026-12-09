@@ -4,7 +4,7 @@ Original fictional arcade content. No real people, archive files, repository mod
 
 ## Original conditions
 
-Move a pencil horizontally along a stamp line across three conveyor lanes. A/D or arrows move, Space or the on-screen Stamp button stamps; held input and quick taps are supported. ZIP cards enter on a deterministic schedule; stamping one replaces its visible ZIP card with a green Markdown card and counts one conversion. Converted cards cannot be stamped again. A missed ZIP or stamping an existing Markdown card increments errors. Untouched Markdown exits safely. Eight conversions unlock the final boss: a ZIP containing exclusively Markdown. Three stamps at the centre before the 240-tick timer expires win. Four errors or exhausting the conveyor without meeting the goal loses. No real files are involved. No random spawns or persistent high scores.
+Move a pencil horizontally along a stamp line across three conveyor lanes. A/D or arrows move, Space or the on-screen Stamp button stamps; held input and quick taps are supported. ZIP cards enter on a deterministic schedule; stamping one replaces its visible ZIP card with a green Markdown card and counts one conversion. Converted cards cannot be stamped again. A missed ZIP or stamping an existing Markdown card increments errors. Untouched Markdown exits safely. Eight conversions unlock the final boss: a ZIP containing exclusively Markdown. Three stamps at the centre before the 240-tick timer expires win. Four errors or exhausting the conveyor without meeting the goal loses. No real files are involved. No random spawns. EZR-010 adds separate local original-rules and rewritten victory rankings.
 
 Movement uses pinned VANILLAJS integer motion2d (256 subunits/pixel, +Y up), inclusive range2d stamp checks, frame-gate presentation and audio2d optional sounds. Fixed 60 Hz, six-step bounded catch-up; focus loss/hidden page/context loss pauses and clears input. Explicit resume required. Terminal states do not advance. Canvas is 480 × 270 logical pixels.
 
@@ -12,7 +12,7 @@ Movement uses pinned VANILLAJS integer motion2d (256 subunits/pixel, +Y up), inc
 
 Only the paused state permits rewriting. The editor changes required conversions (0–12), starting credit (0–12), error allowance (1–99), base conveyor speed (1–4) and boss preapproval. A valid rewrite creates a new paused shift at tick zero with the chosen settings and increments a rewrite counter. Invalid input leaves state unchanged. Settings do not apply just by editing fields.
 
-Guaranteed Victory™ applies goal=0, credit=0, error allowance=99, speed=1 and preapproved boss. It does not unpause. On explicit resume, the first simulation tick wins without a conversion or stamp. Any rewritten victory is labelled EXECUTIVE VICTORY™ rather than an original-rules win; starting credit is displayed separately from actual conversions. Reset original rules starts a fresh original-rules shift. No scores are submitted anywhere.
+Guaranteed Victory™ applies goal=0, credit=0, error allowance=99, speed=1 and preapproved boss. It does not unpause. On explicit resume, the first simulation tick wins without a conversion or stamp. Any rewritten victory is labelled EXECUTIVE VICTORY™ rather than an original-rules win; starting credit is displayed separately from actual conversions. Reset original rules starts a fresh original-rules shift. No scores are submitted anywhere; EZR-010 stores anonymous local victory tuples.
 
 ## Verification
 
