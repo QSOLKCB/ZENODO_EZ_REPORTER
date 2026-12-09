@@ -4,7 +4,7 @@
 
 **Disrupting Discovery. Scaling Silence. Democratising Deletion.**
 
-**THE UNPRODUCTIVITY REVOLUTION™
+THE UNPRODUCTIVITY REVOLUTION™
 
 [![Latest published release](https://img.shields.io/github/v/release/QSOLKCB/ZENODO_EZ_REPORTER?label=published%20release)](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases) [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE) [![Local validation](https://img.shields.io/badge/local%20validation-58%2F58%20passed-brightgreen)](#verification-receipt)
 
