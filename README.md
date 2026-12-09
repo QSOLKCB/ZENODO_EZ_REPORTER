@@ -234,7 +234,7 @@ The timing is one observed local run, not a performance guarantee. Tests use sim
 
 GitHub Pages: **Deploy from a branch → main → / (root)** with `.nojekyll`. No custom build workflow is required.
 
-All ten development milestones are merged. The collection targets v2.0.0; the latest published release at this documentation update is [v1.0.0](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases/tag/v1.0.0). A candidate is not a published release. See [releases](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases) and [Actions](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/actions) for subsequent status.
+All ten development milestones have been completed and merged. See the [latest published release](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases/latest) for the current version, release notes and source archives. See [Actions](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/actions) for workflow and deployment status.
 
 ## Development milestones
 
