@@ -69,7 +69,7 @@ All state is local to the page and resets on reload. No account, payment details
 
 ### Actual architecture (classified as disappointingly simple)
 
-Static HTML, CSS and JavaScript, plus one locally vendored dependency: Three.js r180 (MIT). No package manager, build step, CDN, analytics, authentication, payment system or remote application API is required. The site is served by GitHub Pages; a local copy can run offline.
+Static HTML, CSS and JavaScript, plus locally vendored Three.js r180 (MIT) and four pinned VANILLAJS modules (Apache-2.0). No package manager, build step, CDN, analytics, authentication, payment system or remote application API is required. The site is served by GitHub Pages; a local copy can run offline.
 
 The quantum core contains a rotating wireframe, four orbital rings and 480 seeded decorative particles. It animates automatically in the active page, including when scrolled out of view. Reduced-motion preferences, hidden-tab suspension and a static WebGL fallback are retained. There is no manual pause button.
 
@@ -158,3 +158,7 @@ See [LICENSE](LICENSE) for the repository licence and [the vendored Three.js lic
 **Nothing-as-a-Service™ — working tirelessly to achieve absolutely nothing.**
 
 *Allegedly.*
+
+## NETFLUKS™ Interactive Entertainment (EZR-006 / v1.1.0 candidate)
+
+An Easter egg hides inside the decorative quantum core: activate it seven times, or open [the local arcade cabinet](arcade/). The Quantum Calibration™ demo exercises pinned VANILLAJS movement, range, frame reuse and procedural audio. TEAM-KILLER™ and PENCIL PUSHER™ are concept-only cards for later milestones. See [arcade contract and verification commands](docs/ARCADE.md) and [engine provenance](vendor/vanillajs/provenance.json). No real names, files or reports are involved. No additional remote services.

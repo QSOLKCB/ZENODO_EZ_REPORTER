@@ -1,0 +1,13 @@
+import {test,expect} from "bun:test";
+import {unlockStep} from "../arcade/unlock.mjs";
+import {cartridges,canLaunch} from "../arcade/registry.mjs";
+import {initialCalibration,stepCalibration,beacons,SCALE,W,H,BEACON_COUNT} from "../arcade/calibration.mjs";
+import {FrameGate} from "../vendor/vanillajs/modules/frame-gate/index.js";
+import {createSound2D} from "../vendor/vanillajs/modules/audio2d/index.js";
+test("seven exact activations, bounded count",()=>{let n=0;for(let i=1;i<=7;i++){n=unlockStep(n);expect(n).toBe(i);}expect(unlockStep(n)).toBe(7);for(const v of [-1,8,1.1,NaN,"6",null])expect(()=>unlockStep(v)).toThrow(RangeError);});
+test("only playable allowlist entry launches",()=>{expect(new Set(cartridges.map(c=>c.id)).size).toBe(3);expect(canLaunch("calibration")).toBe(true);for(const id of ["team-killer","pencil-pusher","missing","__proto__"])expect(canLaunch(id)).toBe(false);});
+test("integer movement, immutable state and bounds",()=>{const s=initialCalibration();let t=stepCalibration(s,1,0);expect(t.body.x-s.body.x).toBe(2*SCALE);expect(s.score).toBe(0);expect(Object.isFrozen(t)).toBe(true);for(let i=0;i<1000;i++)t=stepCalibration(t,1,1);expect(t.body.x).toBeLessThanOrEqual((W-10)*SCALE);expect(t.body.y).toBeLessThanOrEqual((H-10)*SCALE);});
+test("all five beacons reachable via controls, terminal and reset",()=>{let s=initialCalibration(),steps=0;while(s.score<BEACON_COUNT&&steps++<3000){const b=beacons[s.score];s=stepCalibration(s,Math.sign(b.x-s.body.x),Math.sign(b.y-s.body.y));}expect(s.score).toBe(BEACON_COUNT);expect(stepCalibration(s,-1,-1)).toBe(s);expect(initialCalibration().score).toBe(0);});
+test("identical control history replays identically",()=>{let a=initialCalibration(),b=initialCalibration();for(let i=0;i<1000;i++){const x=i%3-1,y=(i%7)%3-1;a=stepCalibration(a,x,y);b=stepCalibration(b,x,y);}expect(a).toEqual(b);});
+test("retained frame key and context generation",()=>{const g=new FrameGate();let draws=0;const frame={key:"a",width:480,height:270};const draw=()=>{draws++;};expect(g.present(frame,draw)).toBe(true);expect(g.present(frame,draw)).toBe(false);expect(g.present({...frame,contextEpoch:1},draw)).toBe(true);expect(draws).toBe(2);});
+test("opt-in sound source is deterministic PCM16",()=>{const s=createSound2D({frames:4800,events:[{id:1,sample:0,duration:4800,channel:0,frequency:660,gain:4800,wave:"triangle"}]});expect(s.sampleRate).toBe(48000);const a=s.renderAll();expect(a.length).toBe(4800);expect(a.some(v=>v!==0)).toBe(true);expect(a).toEqual(s.renderAll());});

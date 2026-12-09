@@ -1,0 +1,57 @@
+{
+  "repository": "QSOLKCB/VANILLAJS",
+  "commit": "a44fba969df9af058d778e92fea87824ffb574f8",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "upstream": "modules/motion2d/index.js",
+      "local": "vendor/vanillajs/modules/motion2d/index.js",
+      "gitBlobSha1": "56174c2bc135239ff8677bd337665df54f0df4e5"
+    },
+    {
+      "upstream": "modules/range2d/index.js",
+      "local": "vendor/vanillajs/modules/range2d/index.js",
+      "gitBlobSha1": "3c57697b3f91b53c0bcd4d638c19c6798bf80db5"
+    },
+    {
+      "upstream": "modules/frame-gate/index.js",
+      "local": "vendor/vanillajs/modules/frame-gate/index.js",
+      "gitBlobSha1": "3657ee3ce3eac5e6a46d5239a5070763c00c9121"
+    },
+    {
+      "upstream": "modules/audio2d/index.js",
+      "local": "vendor/vanillajs/modules/audio2d/index.js",
+      "gitBlobSha1": "0070317edcfdc63a314ebab0b29241f9cf315e36"
+    },
+    {
+      "upstream": "LICENSE",
+      "local": "vendor/vanillajs/LICENSE",
+      "gitBlobSha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "upstream": "NOTICE",
+      "local": "vendor/vanillajs/NOTICE",
+      "gitBlobSha1": "ced2dc6add646224f2ba4b353963dc24476aa02a"
+    }
+  ],
+  "references": [
+    {
+      "repository": "QSOLKCB/Games2",
+      "commit": "d14e1510f932ac481d14dce8ed1e7f0d5be3b41c",
+      "paths": [
+        "cartridges.json",
+        "docs/ENGINE_INTEGRATION.md"
+      ],
+      "use": "architecture reference only"
+    },
+    {
+      "repository": "QSOLKCB/ARCADE",
+      "commit": "f29b780734a50171d55ae2f770930db8a487b31c",
+      "paths": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "use": "cabinet presentation and fixed-tick lifecycle reference only"
+    }
+  ]
+}
