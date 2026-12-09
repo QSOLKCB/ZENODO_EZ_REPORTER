@@ -6,3 +6,12 @@ The shader samples source coordinates by p*(1+k*p.yx²), where p=2*uv-1, k=0 for
 
 ## Acceptance
 Run bun test and the existing Python vendor verifier. Serve locally, open both games, compare native/flat/curved modes while idle, playing, paused and at terminal screens. Verify pointer aim at centre and edges in curved mode; test mobile sizes, keyboard/touch, resize, context loss and restoration, and unavailable WebGL. Check original victory/loss and Pencil Pusher override. No new native GPU timing or visual quality claim until a real browser run. This PR focuses on graphics; expanded music, attract mode and persistent scores are not included.
+
+## Review evidence
+
+Runtime head `e02aaf2f72a16b7d8bb9ebf9b59ad967dd9fe387`; tree `1f38c808eed6e1df3e1d37b36276a5a2881eb2d6`.
+
+- Earlier runtime head `130a1354516aa8f2b3b1ddff34da77384b758427`: 43 test cases / 267 assertions passed using exact fetched source, import/export wrappers, Bun-style assertions, simulated Three API and a microtask shim. No native Bun claim.
+- Final shader phase update: all 7 CRT cases / 51 assertions re-executed and passed with the same harness; 8 static DOM wiring checks passed. The 37 earlier test cases / 218 assertions are unchanged, with their game-model and engine inputs preserved; combined inventory 44 cases / 269 assertions. This is not one final native execution.
+- 28/28 original application, engine, game-model, cabinet and existing test blobs preserved exactly.
+- Local Chromium launches but reports WebGL2 unavailable; the container cannot resolve GitHub and Bun is not installed. Shader compilation, visual output, real browser integration and native Bun are NOT RUN. Owner browser comparison is required before release qualification.
