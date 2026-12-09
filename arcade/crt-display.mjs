@@ -44,9 +44,10 @@ export function createCRTDisplay({source,output,select,status,loadThree=loadDefa
      material.uniforms.curvature.value=curvatureFor(requested);
      texture.needsUpdate=true;
      renderer.render(scene,camera);
-     if(failed||renderer.getContext().isContextLost())throw Error("CRT rendering unavailable");
+     if(renderer.getContext().isContextLost()){lost=true;dirty=true;raw("PIXEL / WEBGL CONTEXT LOST");return;}
+     if(failed)throw Error("CRT shader unavailable");
      dirty=false;show(requested,requested==="curved"?"CRT / CURVED PHOSPHOR":"CRT / FLAT PHOSPHOR");
-   }catch{failed=true;raw("PIXEL / WEBGL UNAVAILABLE");}
+   }catch{if(lost){dirty=true;raw("PIXEL / WEBGL CONTEXT LOST");}else{failed=true;raw("PIXEL / WEBGL UNAVAILABLE");}}
  }
  async function init(){
    if(initializing||resources||failed||requested==="pixel")return;

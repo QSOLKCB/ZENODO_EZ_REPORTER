@@ -33,11 +33,12 @@ function start(){if(eligible()&&!raf)raf=requestAnimationFrame(loop);}
 function pause(){paused=true;stop();draw();}
 function reset(){stop();state=initialGame();started=true;paused=false;gate.invalidate();draw();canvas.focus({preventScroll:true});start();}
 function held(d){return [...keys].some(k=>controls[k]===d)||[...pointers.values()].includes(d)||pulses.has(d)||(d==="fire"&&firePointer!==null);}
-function point(e){const rect=canvas.getBoundingClientRect(),sx=(e.clientX-rect.left-canvas.clientLeft)/Math.max(1,canvas.clientWidth),sy=(e.clientY-rect.top-canvas.clientTop)/Math.max(1,canvas.clientHeight);const mapped=crt.mapPoint(sx,sy);return {x:mapped.u*W*S,y:(1-mapped.v)*H*S};}
+function point(e){const rect=canvas.getBoundingClientRect(),sx=(e.clientX-rect.left-canvas.clientLeft)/Math.max(1,canvas.clientWidth),sy=(e.clientY-rect.top-canvas.clientTop)/Math.max(1,canvas.clientHeight);return {u:sx,v:sy};}
 function update(){
   const x=Number(held("right"))-Number(held("left")),y=Number(held("up"))-Number(held("down"));
   const target=aimPoint??queuedAim;
-  const aim=target?aimHeading(target.x-state.body.x,target.y-state.body.y,state.aim):null;
+  const mapped=target?crt.mapPoint(target.u,target.v):null;
+  const aim=mapped?aimHeading(mapped.u*W*S-state.body.x,(1-mapped.v)*H*S-state.body.y,state.aim):null;
   const prev=state;state=stepGame(state,{x,y,aim,fire:held("fire")});pulses.clear();queuedAim=null;
   if(state.fired>prev.fired)effect("shot");if(state.hits>prev.hits)effect("hit");if(state.damage>prev.damage)effect("damage");
   if(terminal()){clearInputs();paused=true;}
