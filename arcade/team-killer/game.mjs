@@ -8,7 +8,7 @@ const canvas=$("arena"),ctx=canvas.getContext("2d"),gate=new FrameGate();
 const controls=Object.freeze({KeyW:"up",ArrowUp:"up",KeyS:"down",ArrowDown:"down",KeyA:"left",ArrowLeft:"left",KeyD:"right",ArrowRight:"right",Space:"fire"});
 const keys=new Set(),pointers=new Map(),pulses=new Set();
 const tickMs=1000/60;
-let state=initialGame(),started=false,paused=true,contextLost=false,epoch=0,raf=0,last=null,acc=0,aimPoint=null,firePointer=null;
+let state=initialGame(),started=false,paused=true,contextLost=false,epoch=0,raf=0,last=null,acc=0,aimPoint=null,queuedAim=null,firePointer=null;
 let audio=null,sound=false,audioPending=false;
 const voices=new Set();
 const banks=Object.fromEntries([["shot",720,1800,"square",2200],["hit",180,4800,"triangle",5400],["damage",80,6000,"noise",3800]].map(([name,frequency,frames,wave,gain])=>[name,createSound2D({frames,events:[{id:1,sample:0,duration:frames,channel:0,frequency,wave,gain,seed:17}]}).renderAll()]));
@@ -25,17 +25,18 @@ function silence(){for(const source of voices){try{source.stop();}catch{/* alrea
 function setText(id,value){const el=$(id);if(el.textContent!==String(value))el.textContent=String(value);}
 function terminal(){return state.phase==="won"||state.phase==="lost";}
 function eligible(){return Boolean(ctx)&&!contextLost&&started&&!paused&&!document.hidden&&document.hasFocus()&&!terminal();}
-function clearInputs(){keys.clear();pointers.clear();pulses.clear();firePointer=null;aimPoint=null;}
+function clearInputs(){keys.clear();pointers.clear();pulses.clear();firePointer=null;aimPoint=null;queuedAim=null;}
 function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=null;acc=0;clearInputs();silence();}
 function start(){if(eligible()&&!raf)raf=requestAnimationFrame(loop);}
 function pause(){paused=true;stop();draw();}
 function reset(){stop();state=initialGame();started=true;paused=false;gate.invalidate();draw();canvas.focus({preventScroll:true});start();}
 function held(d){return [...keys].some(k=>controls[k]===d)||[...pointers.values()].includes(d)||pulses.has(d)||(d==="fire"&&firePointer!==null);}
-function point(e){const rect=canvas.getBoundingClientRect(),sx=(e.clientX-rect.left)/rect.width,sy=(e.clientY-rect.top)/rect.height;return {x:sx*W*S,y:(1-sy)*H*S};}
+function point(e){const rect=canvas.getBoundingClientRect(),sx=(e.clientX-rect.left-canvas.clientLeft)/Math.max(1,canvas.clientWidth),sy=(e.clientY-rect.top-canvas.clientTop)/Math.max(1,canvas.clientHeight);return {x:sx*W*S,y:(1-sy)*H*S};}
 function update(){
   const x=Number(held("right"))-Number(held("left")),y=Number(held("up"))-Number(held("down"));
-  const aim=aimPoint?aimHeading(aimPoint.x-state.body.x,aimPoint.y-state.body.y,state.aim):null;
-  const prev=state;state=stepGame(state,{x,y,aim,fire:held("fire")});pulses.clear();
+  const target=aimPoint??queuedAim;
+  const aim=target?aimHeading(target.x-state.body.x,target.y-state.body.y,state.aim):null;
+  const prev=state;state=stepGame(state,{x,y,aim,fire:held("fire")});pulses.clear();queuedAim=null;
   if(state.fired>prev.fired)effect("shot");if(state.hits>prev.hits)effect("hit");if(state.damage>prev.damage)effect("damage");
   if(terminal()){clearInputs();paused=true;}
 }
@@ -100,26 +101,26 @@ $("sound").addEventListener("click",async()=>{
 });
 window.addEventListener("keydown",e=>{
   if(!eligible()||!Object.hasOwn(controls,e.code)||e.ctrlKey||e.altKey||e.metaKey||(e.code==="Space"&&e.target instanceof HTMLButtonElement))return;
-  e.preventDefault();keys.add(e.code);
+  e.preventDefault();keys.add(e.code);if(!e.repeat)pulses.add(controls[e.code]);
 });
 window.addEventListener("keyup",e=>keys.delete(e.code));
-canvas.addEventListener("pointermove",e=>{if(eligible()&&(e.pointerType==="mouse"||e.pointerId===firePointer))aimPoint=point(e);});
+canvas.addEventListener("pointermove",e=>{if(eligible()&&(e.pointerType==="mouse"||e.pointerId===firePointer)){aimPoint=point(e);if(e.pointerId===firePointer&&pulses.has("fire"))queuedAim=aimPoint;}});
 canvas.addEventListener("pointerdown",e=>{
   if(!eligible()||e.button!==0||firePointer!==null)return;
-  e.preventDefault();canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);firePointer=e.pointerId;aimPoint=point(e);
+  e.preventDefault();canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);firePointer=e.pointerId;aimPoint=point(e);queuedAim=aimPoint;pulses.add("fire");
 });
 for(const event of ["pointerup","pointercancel","lostpointercapture"])canvas.addEventListener(event,e=>{
-  if(firePointer!==e.pointerId)return;firePointer=null;if(e.pointerType!=="mouse"||event!=="pointerup")aimPoint=null;
+  if(firePointer!==e.pointerId)return;firePointer=null;if(event==="pointercancel"){pulses.delete("fire");queuedAim=null;}if(e.pointerType!=="mouse"||event!=="pointerup")aimPoint=null;
 });
 canvas.addEventListener("pointerleave",()=>{if(firePointer===null)aimPoint=null;});
 for(const b of document.querySelectorAll("[data-control]")){
   const d=b.dataset.control;
   b.addEventListener("pointerdown",e=>{
     if(!eligible()||e.button!==0)return;
-    e.preventDefault();b.setPointerCapture(e.pointerId);pointers.set(e.pointerId,d);if(d!=="fire")aimPoint=null;
+    e.preventDefault();b.setPointerCapture(e.pointerId);pointers.set(e.pointerId,d);pulses.add(d);if(d!=="fire"){aimPoint=null;queuedAim=null;}
   });
-  for(const event of ["pointerup","pointercancel","lostpointercapture"])b.addEventListener(event,e=>pointers.delete(e.pointerId));
-  b.addEventListener("click",e=>{if(e.detail===0&&eligible()){pulses.add(d);if(d!=="fire")aimPoint=null;}});
+  for(const event of ["pointerup","pointercancel","lostpointercapture"])b.addEventListener(event,e=>{if(pointers.delete(e.pointerId)&&event==="pointercancel")pulses.delete(d);});
+  b.addEventListener("click",e=>{if(e.detail===0&&eligible()){pulses.add(d);if(d!=="fire"){aimPoint=null;queuedAim=null;}}});
 }
 window.addEventListener("blur",pause);
 window.addEventListener("pagehide",pause);
