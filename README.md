@@ -161,4 +161,8 @@ See [LICENSE](LICENSE) for the repository licence and [the vendored Three.js lic
 
 ## NETFLUKS™ Interactive Entertainment (EZR-006 / v1.1.0 candidate)
 
-An Easter egg hides inside the decorative quantum core: activate it seven times, or open [the local arcade cabinet](arcade/). The Quantum Calibration™ demo exercises pinned VANILLAJS movement, range, frame reuse and procedural audio. TEAM-KILLER™ and PENCIL PUSHER™ are concept-only cards for later milestones. See [arcade contract and verification commands](docs/ARCADE.md) and [engine provenance](vendor/vanillajs/provenance.json). No real names, files or reports are involved. No additional remote services.
+An Easter egg hides inside the decorative quantum core: activate it seven times, or open [the local arcade cabinet](arcade/). The Quantum Calibration™ demo exercises pinned VANILLAJS movement, range, frame reuse and procedural audio. TEAM-KILLER™ is now a playable fictional robot combat cartridge; PENCIL PUSHER™ remains a concept-only card. See [arcade contract and verification commands](docs/ARCADE.md) and [engine provenance](vendor/vanillajs/provenance.json). No real names, files or reports are involved. No additional remote services.
+
+## TEAM-KILLER™ (EZR-007 / v1.2.0 candidate)
+
+[Open the local robot arcade cartridge](arcade/team-killer/). Retire three fictional support robots, then survive three enemy waves alone. Original Canvas 2D sprites, deterministic fixed-tick movement and projectiles, opt-in procedural sound, mouse/keyboard/touch controls, win/loss and restart. No new engine dependencies; see [game contract and verification](docs/TEAM_KILLER.md). No real people or online multiplayer.
