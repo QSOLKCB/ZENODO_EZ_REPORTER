@@ -20,7 +20,7 @@ void main(){
  texture2D(picture,clamp(uv+vec2(0.0,d.y),0.0,1.0)).rgb+
  texture2D(picture,clamp(uv-vec2(0.0,d.y),0.0,1.0)).rgb)*0.25;
  c=c*1.13+max(glow-c,vec3(0.0))*0.16;
- float scan=0.86+0.14*cos(6.2831853*(uv.y*sourceSize.y-0.5));
+ float scan=0.85+0.15*sin(6.2831853*uv.y*sourceSize.y);
  float stripe=mod(floor(gl_FragCoord.x),3.0);
  vec3 mask=vec3(0.94);
  if(stripe<1.0)mask.r=1.0;else if(stripe<2.0)mask.g=1.0;else mask.b=1.0;
