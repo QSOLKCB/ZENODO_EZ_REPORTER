@@ -61,8 +61,12 @@ All papers, staff roles, prices, receipts and performance metrics are invented. 
 
 ## Hyperscale Nothingness™ (EZR-002)
 
-A decorative Three.js r180 quantum core with orbiting rings, particles, a pause control, reduced-motion support, offscreen animation suspension and a CSS fallback. The report/appeal model is unchanged. No telemetry, CDN, network APIs or actual computation claims. The infrastructure metrics and console transcript are fictional. Upstream source and MIT licence: [vendor/three/PROVENANCE.md](vendor/three/PROVENANCE.md).
+A decorative Three.js r180 quantum core with orbiting rings, particles, automatic continuous animation in the active page (including when scrolled out of view), reduced-motion support, hidden-tab suspension and a CSS fallback. The report/appeal model is unchanged. No telemetry, CDN, network APIs or actual computation claims. The infrastructure metrics and console transcript are fictional. Upstream source and MIT licence: [vendor/three/PROVENANCE.md](vendor/three/PROVENANCE.md).
 
 ## PassiveAggressionGPT™ (EZR-003)
 
 Enterprise Diplomatic Intelligence™ delivers prewritten corporate satire through four fictional departments: executive communications, support, appeals and sales. Select a department, cycle its statements, or reset the console. Simulated receipts and appeals gain a separate courtesy message; the report state machine is unchanged. Fictional testimonials are explicitly labelled. No AI inference, free-text inputs, real targets, network calls or data collection.
+
+## Perpetual Nothingness™ (EZR-004)
+
+The decorative core starts automatically and has no play/pause button. It continues rendering while the page is visible, even when scrolled offscreen. Browser background suspension, the system reduced-motion preference and a static WebGL fallback are retained. It does not perform AI inference or affect the report simulation.

@@ -1,15 +1,15 @@
 import * as THREE from "./vendor/three/three.module.min.js";
-const stage=document.getElementById("core-stage"), canvas=document.getElementById("core-canvas"), status=document.getElementById("core-status"), toggle=document.getElementById("core-toggle"), fallback=stage.querySelector(".core-fallback");
+const stage=document.getElementById("core-stage"), canvas=document.getElementById("core-canvas"), status=document.getElementById("core-status"), fallback=stage.querySelector(".core-fallback");
 const motion=matchMedia("(prefers-reduced-motion: reduce)");
-let renderer,scene,camera,assembly,particleCloud,rings=[],frame=0,last=0,visible=true,paused=motion.matches,lost=false,ready=false,resizeObserver,intersectionObserver;
-function fallbackMode(message){ready=false;stop();canvas.hidden=true;fallback.hidden=false;toggle.disabled=true;status.textContent=message;}
+let renderer,scene,camera,assembly,particleCloud,rings=[],frame=0,last=0,lost=false,ready=false,resizeObserver;
+function fallbackMode(message){ready=false;stop();canvas.hidden=true;fallback.hidden=false;status.textContent=message;}
 function stop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;}
-function eligible(){return ready&&!lost&&!paused&&visible&&!document.hidden;}
+function eligible(){return ready&&!lost&&!motion.matches&&!document.hidden;}
 function start(){if(eligible()&&!frame)frame=requestAnimationFrame(tick);}
 function tick(t){frame=0;if(!eligible())return;const dt=last?Math.min((t-last)/1000,.05):0;last=t;assembly.rotation.y+=dt*.22;assembly.rotation.x+=dt*.08;particleCloud.rotation.y-=dt*.035;rings.forEach((r,i)=>{r.rotation.z+=dt*(i%2?-.12:.16);});renderer.render(scene,camera);start();}
 function draw(){if(ready&&!lost)renderer.render(scene,camera);}
 function resize(){if(!ready||lost)return;const w=stage.clientWidth,h=stage.clientHeight;if(w<1||h<1)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw();}
-function setPaused(value){paused=value;toggle.textContent=paused?"Resume animation":"Pause animation";status.textContent=paused?"Decorative core · paused":"Decorative core · operational";if(paused){stop();draw();}else start();}
+function syncMotion(){if(!ready||lost)return;status.textContent=motion.matches?"Decorative core · reduced motion":"Decorative core · perpetual nothingness™";if(motion.matches){stop();draw();}else start();}
 function seeded(){let s=0x12345678;return ()=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return s/4294967296;};}
 try{
   renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:"low-power"});
@@ -29,11 +29,9 @@ try{
   for(let i=0;i<480;i++){const u=rnd()*2-1,a=rnd()*Math.PI*2,r=2.4+rnd()*2.2,q=Math.sqrt(1-u*u);positions[i*3]=r*q*Math.cos(a);positions[i*3+1]=r*u;positions[i*3+2]=r*q*Math.sin(a);}
   const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(positions,3));particleCloud=new THREE.Points(pg,new THREE.PointsMaterial({color:0xa7a2f8,size:.035,transparent:true,opacity:.7}));scene.add(particleCloud);
   canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;fallbackMode("Decorative core · WebGL unavailable");});
-  ready=true;canvas.hidden=false;fallback.hidden=true;toggle.disabled=false;
+  ready=true;canvas.hidden=false;fallback.hidden=true;
   resizeObserver=new ResizeObserver(resize);resizeObserver.observe(stage);
-  intersectionObserver=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)start();else stop();});intersectionObserver.observe(stage);
   document.addEventListener("visibilitychange",()=>{if(document.hidden)stop();else start();});
-  motion.addEventListener("change",e=>setPaused(e.matches));
-  toggle.addEventListener("click",()=>setPaused(!paused));
-  resize();setPaused(paused);
+  motion.addEventListener("change",syncMotion);
+  resize();syncMotion();
 }catch(error){fallbackMode("Decorative core · static fallback");}
