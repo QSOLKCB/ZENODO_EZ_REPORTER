@@ -4,56 +4,148 @@
 
 **Disrupting Discovery. Scaling Silence. Democratising Deletion.**
 
-**[Launch the live enterprise platform →](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)**
+**THE UNPRODUCTIVITY REVOLUTION™ — v2.0.0 collection candidate**
 
-[Dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard) · [Solutions](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#features) · [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) · [Infrastructure](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#hyperscale) · [NETFLUKS™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) · [Pricing](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#pricing)
+[![Latest published release](https://img.shields.io/github/v/release/QSOLKCB/ZENODO_EZ_REPORTER?label=published%20release)](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases) [![Licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE) [![Local validation](https://img.shields.io/badge/local%20validation-58%2F58%20passed-brightgreen)](#verification-receipt)
 
-> **Unofficial fictional parody.** Not affiliated with Zenodo, CERN or any actual repository. No real reports are submitted, no real research is removed, no personal information is collected by the application, and no real purchases are possible. All characters, papers, prices, statistics and corporate claims are invented.
+**[Launch the enterprise platform](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)** · **[Enter NETFLUKS™ Arcade](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/)** · [Releases](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases)
+
+[Dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard) · [Solutions](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#features) · [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) · [Infrastructure](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#hyperscale) · [Theatre](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) · [Pricing](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#pricing)
+
+> **Unofficial fictional parody.** Not affiliated with Zenodo, CERN or any actual repository. No real reports are submitted, research removed, files converted, personal information collected or purchases made. All characters, publications, corporate claims and marketing statistics are invented. The application is entertainment, not a moderation service.
 
 ## The future of Nothing-as-a-Service™
 
-At ZENODO_EZ_REPORTER™, we believe the future of open science lies not in making knowledge more accessible, but in making its inaccessibility more scalable.
-
-Introducing Artificial Administrative Intelligence™: our AI-powered, quantum-ready, blockchain-adjacent enterprise platform for the simulated elimination of unnecessary intellectual availability.
+Introducing Artificial Administrative Intelligence™: our quantum-ready, blockchain-adjacent fictional enterprise platform for the simulated elimination of unnecessary intellectual availability.
 
 We don't solve scientific disagreements. We eliminate the requirement to have them. In simulation.
 
 **Series F imaginary funding. 437% fabricated executive confidence. Zero actual administrative authority.**
 
-## The enterprise experience
+The second generation extends the original satirical dashboard into a self-contained retro arcade collection. Behind the enterprise marketing is real, inspectable software: deterministic game models, locally pinned rendering and audio code, and a reproducible regression suite.
+
+## Enterprise solutions™
 
 | Proprietary technology™ | Revolutionary capability |
 | --- | --- |
 | PeerDelete™ | One simulated report hides eight invented publications. |
 | AppealLoop™ | Your appeal is important to our appeal queue. |
-| MotiveGPT™ | Executive summaries before investigations. A fictional marketing concept. |
+| MotiveGPT™ | Executive summaries before investigations; a fictional marketing concept. |
 | SchrödingerClick™ | Both clicked and unclicked until observed by a committee. |
-| AllegedlyShield™ | Disclaimer orchestration. Not legal protection. |
+| AllegedlyShield™ | Disclaimer orchestration, not legal protection. |
 | TrustMeBro™ | Verification without the inconvenience of verification. |
 | PencilPusher Pro™ | Industrial-scale rubber stamping. |
 | AccountabilityVPN™ | Responsibility routed through seventeen imaginary departments. |
 | PassiveAggressionGPT™ | 24 prewritten statements across four fictional departments. |
 | Professional Politeness Engine™ | Maximum courtesy, minimum substance. |
 | Perpetual Nothingness™ | Hardware-accelerated decorative quantum core. |
-| NETFLUKS™ | Seven-scene caption-led scientific mockumentary. |
+| NETFLUKS™ | Caption-led mockumentary and local retro arcade. |
 | ProofOfDeletion™ | Fictional blockchain consensus with nothing left to agree on. |
 | DOI-404™ | Fictional identifiers with exciting availability characteristics. |
 
-The named technologies are satirical branding, not claims of implemented AI, blockchain, quantum computing or actual moderation services.
+These names are satirical branding, not claims of implemented AI, blockchain, quantum computation or actual moderation.
 
-## Executive demonstration protocol™
+### Executive demonstration protocol™
 
-1. Open the [live dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard).
-2. Report any of the eight invented research papers.
-3. Observe simulated collateral deletion and the administrative receipt.
-4. Submit an appeal to receive a prewritten courtesy message.
-5. Restore the simulation to bring all eight papers back.
-6. Visit [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) to generate more corporate statements.
-7. Visit [NETFLUKS™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) for the mockumentary.
+1. Open the [dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard) and report any of the eight invented papers.
+2. Observe the simulated collateral deletion and administrative receipt.
+3. Submit an appeal for a prewritten courtesy message; restore the simulation to return all eight papers.
+4. Explore [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) for more corporate statements.
+5. Visit the [theatre](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) or activate the decorative quantum core seven times to discover the arcade.
 
-All state is local to the page and resets on reload. No account, payment details, input about real people or external report service is involved.
+The enterprise simulation resets on reload. No accounts, payment details or real reporting service are involved.
 
-## Our independently unverified enterprise architecture
+## NETFLUKS™ Interactive Entertainment
+
+[![NETFLUKS — The Unproductivity Revolution](assets/arcade-banner.svg)](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/)
+
+**[Enter the arcade cabinet](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/)**
+
+Activate the quantum core seven times using pointer or keyboard, or follow the direct link above. The collection includes animated original SVG cabinet artwork, a reduced-motion-aware attract animation with an off switch, three playable cartridges and local victory rankings.
+
+| Cartridge | Mission | Launch |
+| --- | --- | --- |
+| QUANTUM CALIBRATION™ | Collect five beacons; demonstrate the pinned engine primitives. | [Cabinet](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/) |
+| TEAM-KILLER™ | Retire three fictional support robots, then survive three opposition waves alone. | [Play](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/team-killer/) |
+| PENCIL PUSHER™ | Convert fictional ZIP cards, protect Markdown and confront the final ZIP paradox. Or rewrite the rules. | [Play](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/pencil-pusher/) |
+
+### TEAM-KILLER™ — Strategic Isolation™
+
+*Teamwork is an optional dependency.*
+
+Remove three amber support robots, then defeat waves of three, four and five opposition robots. The third wave has double durability. Five shield points, unlimited energy pulses with cooldown, wave warnings, pixel destruction effects, opt-in sound and music, win/loss and restart.
+
+| Input | Action |
+| --- | --- |
+| WASD / arrows | Move |
+| Mouse | Aim |
+| Primary pointer / Space | Fire |
+| Direction pad / FIRE™ | Touch or on-screen controls |
+| Pause / Resume / Restart | Shift lifecycle |
+
+[Game contract](docs/TEAM_KILLER.md)
+
+### PENCIL PUSHER™ — Executive Override™
+
+*File extensions first. Contents later. Starting conditions negotiable.*
+
+Move a pencil along the approval line across three conveyor lanes. Stamp eight fictional ZIP cards into Markdown under the original rules, avoid four administrative errors, and stamp the final ZIP containing exclusively Markdown three times before its timer expires.
+
+| Input | Action |
+| --- | --- |
+| A / D or left / right arrows | Move |
+| Space / STAMP™ | Stamp |
+| P or Pause | Executive Override™ |
+| Reset original rules | Restore the original challenge |
+
+The pause menu allows editing the required conversions, starting credit, error allowance, conveyor speed and final-boss preapproval. Applying a rewrite resets the shift while remaining paused.
+
+**Guaranteed Victory™** sets the conversion requirement to zero and pre-approves the boss. Resume to win on the next simulation tick with zero actual conversions. The result is explicitly labelled as a rewritten victory.
+
+| Model route | Simulation ticks | ZIP conversions | Stamps |
+| --- | ---: | ---: | ---: |
+| Original conditions | 1,322 | 8 | 11 |
+| Guaranteed Victory™ | 1 | 0 | 0 |
+
+These are observed deterministic game routes, not computational performance benchmarks. [Game contract and evidence](docs/PENCIL_PUSHER.md)
+
+*Why optimise the algorithm when you can optimise the definition of success?*
+
+### PHOSPHOR OVERDRIVE™ — Display technology
+
+Both games offer three presentation modes:
+
+| Mode | Rendering |
+| --- | --- |
+| Native Pixels | Original 480 × 270 Canvas 2D image |
+| CRT Phosphor (default) | Three.js CRT shader, scanlines, RGB mask, neighbour glow and vignette |
+| Curved CRT | CRT effects plus a symmetric screen warp, matched by TEAM-KILLER pointer mapping |
+
+The CRT layer displays at a fixed 960 × 540 resolution, retains native input authority and falls back to Canvas 2D if WebGL fails. The simulation remains independent of presentation.
+
+Both games include original four-second, three-lane chiptune loops composed with VANILLAJS audio2d, separate opt-in effects and music, and tick-driven pixel particles capped at 192. Music stops on pause, focus loss or termination. See the [CRT contract](docs/CRT.md) and [collection contract](docs/COLLECTION.md).
+
+### Local performance rankings & certificates™
+
+| Ranking | Admitted results |
+| --- | --- |
+| Strategic Isolation™ | TEAM-KILLER victories |
+| Empirical Performance™ | PENCIL PUSHER original-rules victories |
+| Executive Performance™ | PENCIL PUSHER rewritten victories |
+
+Up to five distinct winning results per category, ordered by fastest simulation ticks and documented tie-breakers. Local browser storage contains anonymous result tuples only, with session-memory fallback if unavailable. Clear local rankings removes the collection's own storage key. There are no online submissions, names, accounts or telemetry.
+
+Victory unlocks a printable fictional **Certificate of Administrative Excellence™** containing the category, ticks, completed work, errors and rewrites. These are local game awards, not academic credentials or independent verification. Browser scores are editable and untrusted.
+
+## NETFLUKS™ Originals
+
+**Schrödinger's Report Button — An Allegedly Scientific Investigation**
+
+[Enter the theatre](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) · [Production script](docs/MOCKUMENTARY.md)
+
+Seven caption-led scenes: The Opening, The Experiment, The Pencil Pusher Effect, The Selective Compliance Paradox, The Appeals Department, The Grand Unified Excuse and The Conclusion. Not a rendered video.
+
+## Independently unverified enterprise architecture™
 
 | Resource | Marketing edition™ |
 | --- | ---: |
@@ -65,25 +157,31 @@ All state is local to the page and resets on reload. No account, payment details
 | Actual AI inference | 0 |
 | Actual reports submitted | 0 |
 
-*All invented quantities are jokes, not measurements. The only actual 3D processing is decorative rendering.*
+*Marketing quantities are jokes, not measurements.*
 
-### Actual architecture (classified as disappointingly simple)
+### Actual architecture — classified as disappointingly simple
 
-Static HTML, CSS and JavaScript, plus locally vendored Three.js r180 (MIT) and four pinned VANILLAJS modules (Apache-2.0). No package manager, build step, CDN, analytics, authentication, payment system or remote application API is required. The site is served by GitHub Pages; a local copy can run offline.
+Static HTML, CSS and native JavaScript ES modules. No build step, runtime package installation, CDN, remote application API, authentication or payment service. GitHub Pages serves the repository directly; a local checkout can run offline.
 
-The quantum core contains a rotating wireframe, four orbital rings and 480 seeded decorative particles. It animates automatically in the active page, including when scrolled out of view. Reduced-motion preferences, hidden-tab suspension and a static WebGL fallback are retained. There is no manual pause button.
+| Component | Responsibility |
+| --- | --- |
+| Root `model.mjs`, `app.mjs`, `remarks.mjs`, `scenes.mjs` | Fictional report/appeal/restore, statements and theatre |
+| `core.mjs` | Decorative Three.js quantum core: wireframe, four rings and 480 seeded particles |
+| `arcade/*/model.mjs`, `arcade/calibration.mjs` | Fixed-tick game rules, integer motion and deterministic replay |
+| `arcade/crt-display.mjs`, `arcade/crt-math.mjs` | Presentation-only shader, display lifecycle and pointer warp |
+| `arcade/collection.mjs`, `scores.mjs`, `music.mjs`, `effects.mjs` (within arcade/) | Local results, music, particles and certificate lifecycle |
+| `vendor/three/` | Pinned Three.js r180, MIT |
+| `vendor/vanillajs/` | Four pinned VANILLAJS modules, Apache-2.0 |
+| `tests/` | Bun regression suite |
+| `scripts/verify_arcade_vendor.py` | Offline Git blob integrity verification |
 
-Upstream version and licence: [Three.js provenance](vendor/three/PROVENANCE.md).
+VANILLAJS supplies motion2d, range2d, frame-gate and audio2d. The games advance at 60 Hz with bounded catch-up. Canvas owns the game view and input; the Three.js overlay never controls simulation. The arcade collection adds no new engine dependencies.
 
-## NETFLUKS™ ORIGINALS
-
-**Schrödinger's Report Button — An Allegedly Scientific Investigation**
-
-[Enter the theatre](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) or read the [production script](docs/MOCKUMENTARY.md).
-
-Seven scenes: The Opening, The Experiment, The Pencil Pusher Effect, The Selective Compliance Paradox, The Appeals Department, The Grand Unified Excuse and The Conclusion. The current presentation is caption-led, not a rendered video.
+See [Three.js provenance](vendor/three/PROVENANCE.md), [VANILLAJS provenance](vendor/vanillajs/provenance.json) and [arcade engineering contract](docs/ARCADE.md).
 
 ## Run locally
+
+Prerequisites: Git and Python (or uv); Bun is needed only for the tests. Use a modern browser with Canvas 2D and optionally WebGL2 and Web Audio.
 
 ```bash
 git clone https://github.com/QSOLKCB/ZENODO_EZ_REPORTER.git
@@ -91,61 +189,77 @@ cd ZENODO_EZ_REPORTER
 uv run --no-project python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Alternatively, use `python3 -m http.server 8000 --bind 127.0.0.1` if Python is already installed. No dependency installation is required to serve the site.
+Open the [enterprise platform](http://127.0.0.1:8000/), [arcade](http://127.0.0.1:8000/arcade/), [TEAM-KILLER](http://127.0.0.1:8000/arcade/team-killer/) or [PENCIL PUSHER](http://127.0.0.1:8000/arcade/pencil-pusher/). Alternatively use `python3 -m http.server 8000 --bind 127.0.0.1` if Python is installed. No dependency installation is required to serve the site.
 
-To update an existing clone:
-
-```bash
-git switch main
-git pull --ff-only origin main
-bun test
-```
-
-### Decorative core troubleshooting
-
-If the core renders but does not rotate, check the status underneath it. A reduced-motion status means that the browser is honouring an accessibility preference. To inspect the preference, run this read-only expression in the browser console:
-
-```js
-matchMedia("(prefers-reduced-motion: reduce)").matches
-```
-
-On GNOME, the corresponding system setting can be inspected with:
+To update and qualify an existing clone:
 
 ```bash
-gsettings get org.gnome.desktop.interface enable-animations
+git switch main &&
+git pull --ff-only origin main &&
+git rev-parse HEAD &&
+test -f arcade/collection.mjs &&
+bun test &&
+uv run --no-project python scripts/verify_arcade_vendor.py
 ```
 
-If you prefer desktop animations, enable them through your own accessibility settings. This is a system-wide preference, not a site requirement. If WebGL is unavailable, the page displays a static fallback and the report simulation remains independent of the 3D core.
+### Troubleshooting
 
-## Tests & deployment
+- If the core is static, inspect `matchMedia("(prefers-reduced-motion: reduce)").matches` in the browser console. The decorative animation honours accessibility preferences, suspends in hidden tabs and has a static fallback. On GNOME, inspect `gsettings get org.gnome.desktop.interface enable-animations`. Change system accessibility preferences only if desired.
+- If CRT is unavailable, select Native Pixels; the original simulation remains playable.
+- Audio is opt-in. Enable sound and music independently using their buttons; resume a paused shift explicitly.
+- If rankings cannot persist, the page reports session-only storage. Clear rankings from the collection UI.
+- A missing arcade path may mean an old checkout; inspect HEAD and pull main before serving again.
 
-```bash
-bun test
-```
+## Verification receipt
 
-The Bun suites cover the simulated report, appeal and restore model, theatre data and the corporate statement selector. Tests do not imply browser/WebGL coverage.
+**Owner-executed post-merge validation — 10 December 2026**
 
-GitHub Pages uses **Deploy from a branch → main → / (root)** with `.nojekyll`. No custom build workflow is required.
+Source: [merged commit `994cf96acf36c1da95c9037df2967e9afd6800d5`](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/commit/994cf96acf36c1da95c9037df2967e9afd6800d5), tree `9c29311b92132dc429482ddc78f3b9fe8949e5ff` ([PR #10](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/10)).
 
-- [Live site](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)
-- [Repository Actions](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/actions)
-- [Pull requests](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pulls)
-
-## Enterprise milestones
-
-| Milestone | Delivery |
+| Verification | Observed result |
 | --- | --- |
-| EZR-001 — Enterprise Ultra AI™ | Interactive fictional dashboard, theatre and banner. |
-| EZR-002 — Hyperscale Nothingness™ | Three.js core and infrastructure theatre. |
-| EZR-003 — Enterprise Diplomatic Intelligence™ | Corporate statement console, receipts and testimonials. |
-| EZR-004 — Perpetual Nothingness™ | Automatic decorative animation with no manual controls. |
-| EZR-005 — Global Launch Documentation™ | Live demo links, feature guide and operational documentation. |
+| Bun version | 1.4.5 (a7733435c) |
+| Test files | 8 |
+| Test cases | 58 passed, 0 failed |
+| Assertions | 377 |
+| Recorded test duration | 94 ms |
+| VANILLAJS blob integrity | 6/6 PASS — VANILLAJS_VENDOR_VERIFIED |
+| Local HTTP delivery | Root, cabinet, PENCIL PUSHER and collection modules served (200/304) |
+
+The suite covers the report model, diplomatic statements, calibration, original and rewritten game routes, CRT mapping and simulated context recovery, keyboard isolation, score persistence/fallback, deterministic audio, particle bounds and certificate lifecycle.
+
+The timing is one observed local run, not a performance guarantee. Tests use simulated browser/audio/rendering interfaces where appropriate; HTTP success establishes delivery, not GPU output or a full gameplay pass. Real browser visual/audio/print checks and extracted release archive validation remain separate qualification steps. The receipt applies to the source commit above, not every future revision.
+
+## Deployment & release status
+
+GitHub Pages: **Deploy from a branch → main → / (root)** with `.nojekyll`. No custom build workflow is required.
+
+All ten development milestones are merged. The collection targets v2.0.0; the latest published release at this documentation update is [v1.0.0](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases/tag/v1.0.0). A candidate is not a published release. See [releases](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/releases) and [Actions](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/actions) for subsequent status.
+
+## Development milestones
+
+| Milestone | Target | Delivery |
+| --- | --- | --- |
+| [EZR-001](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/1) — Enterprise Ultra AI™ | v1.0.0 | Dashboard, theatre, banner |
+| [EZR-002](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/2) — Hyperscale Nothingness™ | v1.0.0 | Three.js core, fictional infrastructure |
+| [EZR-003](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/3) — Enterprise Diplomatic Intelligence™ | v1.0.0 | PassiveAggressionGPT, receipts, testimonials |
+| [EZR-004](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/4) — Perpetual Nothingness™ | v1.0.0 | Automatic decorative animation |
+| [EZR-005](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/5) — Global Launch | v1.0.0 | Operational documentation |
+| [EZR-006](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/6) — Unproductive Productivity™ | v1.1.0 | Hidden arcade and engine integration |
+| [EZR-007](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/7) — TEAM-KILLER™ | v1.2.0 | Robot arcade cartridge |
+| [EZR-008](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/8) — PENCIL PUSHER™ | v1.3.0 | Conveyor arcade and Executive Override |
+| [EZR-009](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/9) — Phosphor Overdrive™ | v1.4.0 | Three.js CRT presentation |
+| [EZR-010](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pull/10) — The Unproductivity Revolution™ | v2.0.0 | Animated cabinet, chip music, particles, rankings and certificates |
+
+## Engineering documentation
+
+[Arcade](docs/ARCADE.md) · [TEAM-KILLER](docs/TEAM_KILLER.md) · [PENCIL PUSHER](docs/PENCIL_PUSHER.md) · [CRT](docs/CRT.md) · [Collection and release qualification](docs/COLLECTION.md) · [Mockumentary](docs/MOCKUMENTARY.md)
 
 ## Fiction policy & licence
 
-Satire targets fictional bureaucracy, administrative incentives and enterprise hype, not identifiable individuals. Do not use this project to identify, impersonate, accuse or target real people. The application is not a reporting service and is not affiliated with any actual research repository.
+Satire targets fictional bureaucracy, administrative incentives and enterprise hype, not identifiable individuals. Do not use the project to identify, impersonate, accuse or target real people. The application has no actual administrative authority.
 
-See [LICENSE](LICENSE) for the repository licence and [the vendored Three.js licence](vendor/three/LICENSE) for its separately licensed dependency.
+Repository: [Apache-2.0](LICENSE). Vendored [Three.js MIT licence](vendor/three/LICENSE) and [VANILLAJS Apache-2.0 licence](vendor/vanillajs/LICENSE) with [NOTICE](vendor/vanillajs/NOTICE). Games2 and ARCADE inspired the cabinet architecture; no donor artwork or game code was copied directly.
 
 ---
 
@@ -153,32 +267,8 @@ See [LICENSE](LICENSE) for the repository licence and [the vendored Three.js lic
 
 *(Fictional foundation.)*
 
-**ISO 9001-ish. Accountability sold separately.**
+**58 actual passing tests. 377 actual passing assertions. 437% imaginary executive confidence.**
 
 **Nothing-as-a-Service™ — working tirelessly to achieve absolutely nothing.**
 
 *Allegedly.*
-
-## NETFLUKS™ Interactive Entertainment (EZR-006 / v1.1.0 candidate)
-
-An Easter egg hides inside the decorative quantum core: activate it seven times, or open [the local arcade cabinet](arcade/). The Quantum Calibration™ demo exercises pinned VANILLAJS movement, range, frame reuse and procedural audio. TEAM-KILLER™ is now a playable fictional robot combat cartridge; PENCIL PUSHER™ is now a playable fictional archive conveyor cartridge. See [arcade contract and verification commands](docs/ARCADE.md) and [engine provenance](vendor/vanillajs/provenance.json). No real names, files or reports are involved. No additional remote services.
-
-## TEAM-KILLER™ (EZR-007 / v1.2.0 candidate)
-
-[Open the local robot arcade cartridge](arcade/team-killer/). Retire three fictional support robots, then survive three enemy waves alone. Original Canvas 2D sprites, deterministic fixed-tick movement and projectiles, opt-in procedural sound, mouse/keyboard/touch controls, win/loss and restart. No new engine dependencies; see [game contract and verification](docs/TEAM_KILLER.md). No real people or online multiplayer.
-
-## PENCIL PUSHER™ (EZR-008 / v1.3.0 candidate)
-
-[Play the fictional conveyor cartridge](arcade/pencil-pusher/). Convert eight invented ZIP cards into Markdown while protecting existing Markdown, then confront a ZIP containing only Markdown. Pause to open Executive Override™ and rewrite the starting conditions; Guaranteed Victory™ sets a zero conversion goal and pre-approves the boss. Resume to win on the next tick. Rewritten results are explicitly labelled, and resetting restores original rules. See [game contract](docs/PENCIL_PUSHER.md). No real files or external services.
-
-## PHOSPHOR OVERDRIVE™ (EZR-009 / v1.4.0 candidate)
-
-Both arcade games offer native pixels, flat CRT and curved CRT display modes. The existing pinned Three.js r180 renders a presentation-only CanvasTexture through an original shader: scanlines, RGB phosphor mask, subtle neighbour glow and vignette. Curved mode maps pointer aim through the same warp; keyboard/touch controls and simulation models remain unchanged. WebGL failure falls back to native pixels. See [display contract](docs/CRT.md). No additional dependencies.
-
-## THE UNPRODUCTIVITY REVOLUTION™ (EZR-010 / v2.0.0 candidate)
-
-[![NETFLUKS arcade banner](assets/arcade-banner.svg)](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/)
-
-[Enter the arcade](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/) · [TEAM-KILLER™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/team-killer/) · [PENCIL PUSHER™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/pencil-pusher/)
-
-Original animated artwork, separate opt-in chip music, tick-driven pixel particles, local top-five victory rankings and printable fictional certificates. Empirical and Executive victories are never mixed. Browser storage is limited to anonymous game result tuples; it is local, editable, and not independent evidence. The existing games and CRT modes remain intact. See [collection contract](docs/COLLECTION.md).
