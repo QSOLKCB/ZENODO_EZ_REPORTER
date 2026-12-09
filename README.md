@@ -54,3 +54,7 @@ The script is in [docs/MOCKUMENTARY.md](docs/MOCKUMENTARY.md). GitHub Pages can 
 All papers, staff roles, prices, receipts and performance metrics are invented. Do not use this project to identify, impersonate, accuse or target real people. Nothing in this project is a real reporting or moderation service. No real records are deleted.
 
 **ISO 9001-ish. Accountability sold separately. Allegedly.**
+
+*Dedicated to the International Foundation for Baseless Academic Claims & Unsubstantiated Research Allegations™.*
+
+(Fictional foundation.)
