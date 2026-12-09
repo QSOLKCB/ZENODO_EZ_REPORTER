@@ -12,7 +12,7 @@ A fictional robot arcade game. No real people, identifiable likenesses, real-wor
 - Energy pulses have unlimited ammunition and a ten-tick cooldown; move six pixels per tick; bounded lifetime of 85 ticks. Collision is an inclusive endpoint-range query (11 pixels), not swept geometry. Stable target/shot ordering resolves overlaps.
 - Movement: WASD or arrow keys; aim follows movement until mouse aiming takes precedence. Space or held primary canvas pointer fires. On-screen direction and fire buttons support held pointers; keyboard activation queues a single fixed-tick action. No inputs are retained after pause, focus loss, hidden tab or exit. A paused game requires explicit resume. Sound is opt-in.
 - The arena is 480 × 270 logical pixels, rendered at fixed canvas resolution. Canvas inverts the engine's +Y-up coordinates. Motion uses exact integer subunits (256/pixel) and a 60 Hz fixed simulation tick, with at most six catch-up steps per frame. Target steering uses sixteen quantized directions and endpoint contact; no rigid-body or realistic combat claims.
-- All state is page-local. No accounts, data collection, real reports, external runtime calls, or storage.
+- Simulation state is page-local. EZR-010 stores anonymous local victory tuples; no accounts, telemetry, real reports or external runtime calls.
 
 ## Engine and source boundary
 

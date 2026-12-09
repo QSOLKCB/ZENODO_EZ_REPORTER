@@ -21,7 +21,7 @@ function fixture(slug,api){
   Object.assign(canvas,{width:480,height:270,getContext:()=>new Proxy({},{get:(o,k)=>o[k]??(()=>{})})});
   const document=Object.assign(new Target(),{getElementById:get,querySelectorAll:()=>[],hasFocus:()=>true});
   const window=new Target(),pending=new Map();let serial=0,clock=0;
-  const deps={...motion,...api,FrameGate,createSound2D,createCRTDisplay:()=>({present(){},mapPoint(u,v){return {u,v};}}),document,window,HTMLButtonElement:Button,requestAnimationFrame:fn=>{pending.set(++serial,fn);return serial;},cancelAnimationFrame:id=>pending.delete(id)};
+  const deps={...motion,...api,FrameGate,createSound2D,createCRTDisplay:()=>({present(){},mapPoint(u,v){return {u,v};}}),createCollection:()=>({sync(){},reset(){},observe(){},paint(){}}),document,window,HTMLButtonElement:Button,requestAnimationFrame:fn=>{pending.set(++serial,fn);return serial;},cancelAnimationFrame:id=>pending.delete(id)};
   const state=new Function(...Object.keys(deps),source.replace(/^import .*;\n/gm,"")+"\nreturn ()=>state;")(...Object.values(deps));
   function tick(n=1){for(let i=0;i<n;i++){clock+=17;const jobs=[...pending.values()];pending.clear();for(const fn of jobs)fn(clock);}}
   get("play").emit("click");tick(2);
@@ -51,5 +51,23 @@ for(const [slug,api,counter] of [["team-killer",robot,"fired"],["pencil-pusher",
     f.window.emit("keydown",{target:f.canvas,code:"ArrowRight",repeat:false});
     f.window.emit("keyup",{target:f.canvas,code:"ArrowRight"});f.tick(2);
     expect(f.state().body.x).toBe(x+2*api.S);
+  });
+}
+
+for(const [slug,api,counter] of [["team-killer",robot,"fired"],["pencil-pusher",pencil,"stamps"]]){
+  test(slug+" collection controls do not leak queued game input",()=>{
+    const f=fixture(slug,api),before=f.state();
+    for(const id of ["music","clear-rankings","print-certificate"]){
+      f.window.emit("keydown",{target:f.canvas,code:"KeyD",repeat:false});
+      f.window.emit("keydown",{target:f.canvas,code:"Space",repeat:false});
+      const button=f.get(id);button.emit("focus");
+      for(const code of ["Space","ArrowRight","KeyP"]){
+        expect(f.window.emit("keydown",{target:button,code,repeat:false}).defaultPrevented).toBe(false);
+        f.window.emit("keyup",{target:button,code});
+      }
+      f.tick(2);
+    }
+    expect(f.state().body.x).toBe(before.body.x);expect(f.state()[counter]).toBe(before[counter]);
+    expect(f.state().tick).toBeGreaterThan(before.tick);
   });
 }

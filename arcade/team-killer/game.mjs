@@ -1,3 +1,4 @@
+import {createCollection} from "../collection.mjs";
 import {createCRTDisplay} from "../crt-display.mjs";
 import {S,W,H,MAX_HP,WAVES,aimHeading,initialGame,stepGame,review} from "./model.mjs";
 import {direction2D} from "../../vendor/vanillajs/modules/motion2d/index.js";
@@ -7,6 +8,7 @@ import {createSound2D} from "../../vendor/vanillajs/modules/audio2d/index.js";
 const $=id=>document.getElementById(id);
 const canvas=$("arena"),ctx=canvas.getContext("2d"),gate=new FrameGate();
 const crt=createCRTDisplay({source:canvas,output:$("crt-output"),select:$("display-mode"),status:$("display-status")});
+const collection=createCollection("team-killer",$);
 const controls=Object.freeze({KeyW:"up",ArrowUp:"up",KeyS:"down",ArrowDown:"down",KeyA:"left",ArrowLeft:"left",KeyD:"right",ArrowRight:"right",Space:"fire"});
 const keys=new Set(),pointers=new Map(),pulses=new Set();
 const tickMs=1000/60;
@@ -28,10 +30,10 @@ function setText(id,value){const el=$(id);if(el.textContent!==String(value))el.t
 function terminal(){return state.phase==="won"||state.phase==="lost";}
 function eligible(){return Boolean(ctx)&&!contextLost&&started&&!paused&&!document.hidden&&document.hasFocus()&&!terminal();}
 function clearInputs(){keys.clear();pointers.clear();pulses.clear();firePointer=null;aimPoint=null;queuedAim=null;}
-function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=null;acc=0;clearInputs();silence();}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=null;acc=0;clearInputs();silence();collection.sync(false);}
 function start(){if(eligible()&&!raf)raf=requestAnimationFrame(loop);}
 function pause(){paused=true;stop();draw();}
-function reset(){stop();state=initialGame();started=true;paused=false;gate.invalidate();draw();canvas.focus({preventScroll:true});start();}
+function reset(){stop();state=initialGame();collection.reset();started=true;paused=false;gate.invalidate();draw();canvas.focus({preventScroll:true});start();}
 function held(d){return [...keys].some(k=>controls[k]===d)||[...pointers.values()].includes(d)||pulses.has(d)||(d==="fire"&&firePointer!==null);}
 function point(e){const rect=canvas.getBoundingClientRect(),sx=(e.clientX-rect.left-canvas.clientLeft)/Math.max(1,canvas.clientWidth),sy=(e.clientY-rect.top-canvas.clientTop)/Math.max(1,canvas.clientHeight);return {u:sx,v:sy};}
 function update(){
@@ -39,7 +41,7 @@ function update(){
   const target=aimPoint??queuedAim;
   const mapped=target?crt.mapPoint(target.u,target.v):null;
   const aim=mapped?aimHeading(mapped.u*W*S-state.body.x,(1-mapped.v)*H*S-state.body.y,state.aim):null;
-  const prev=state;state=stepGame(state,{x,y,aim,fire:held("fire")});pulses.clear();queuedAim=null;
+  const prev=state;state=stepGame(state,{x,y,aim,fire:held("fire")});pulses.clear();queuedAim=null;collection.observe(prev,state);
   if(state.fired>prev.fired)effect("shot");if(state.hits>prev.hits)effect("hit");if(state.damage>prev.damage)effect("damage");
   if(terminal()){clearInputs();paused=true;}
 }
@@ -75,12 +77,14 @@ function paint(){
   const x=state.body.x/S,y=H-state.body.y/S;
   if(state.hp>0){robot(x,y,"#64f4e5","player",state.hp,state.aim);if(state.invulnerable){ctx.strokeStyle="#82dbff";ctx.strokeRect(Math.round(x)-15.5,Math.round(y)-15.5,31,31);}}
   else{rect(x-9,y-3,18,6,"#46516b");rect(x-3,y-9,6,18,"#46516b");}
+  collection.paint(ctx,state.tick);
   if(state.briefing>0||terminal()){
     rect(0,9,W,23,"#070b17");ctx.fillStyle=state.phase==="lost"?"#ff809d":"#ffcb72";ctx.font="bold 11px monospace";ctx.textAlign="center";
     ctx.fillText(terminal()?(state.phase==="won"?"SHIFT COMPLETE™":"RESTRUCTURING COMPLETE™"):"WAVE "+state.wave+" / INCOMING",W/2,24);ctx.textAlign="start";
   }
 }
 function draw(){
+  collection.sync(eligible());
   if(ctx&&!contextLost&&gate.present({key:state.tick,width:canvas.width,height:canvas.height,contextEpoch:epoch},paint))crt.present();
   setText("phase",state.phase==="squad"?"I / SQUAD":state.phase==="wave"?"II / "+state.wave+" OF "+WAVES:state.phase.toUpperCase());
   setText("hp",state.hp+" / "+MAX_HP);setText("removed",state.removed+" / 3");setText("defeated",state.defeated+" / 12");
@@ -104,8 +108,9 @@ $("sound").addEventListener("click",async()=>{
 });
 const displaySelect=$("display-mode");
 displaySelect.addEventListener("focus",clearInputs);
+for(const id of ["music","clear-rankings","print-certificate"])$(id).addEventListener("focus",clearInputs);
 window.addEventListener("keydown",e=>{
-  if(e.target===displaySelect||e.target?.parentElement===displaySelect)return;
+  if(e.target===displaySelect||e.target?.parentElement===displaySelect||["music","clear-rankings","print-certificate"].some(id=>e.target===$(id)))return;
   if(!eligible()||!Object.hasOwn(controls,e.code)||e.ctrlKey||e.altKey||e.metaKey||(e.code==="Space"&&e.target instanceof HTMLButtonElement))return;
   e.preventDefault();keys.add(e.code);if(!e.repeat)pulses.add(controls[e.code]);
 });

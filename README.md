@@ -174,3 +174,11 @@ An Easter egg hides inside the decorative quantum core: activate it seven times,
 ## PHOSPHOR OVERDRIVE™ (EZR-009 / v1.4.0 candidate)
 
 Both arcade games offer native pixels, flat CRT and curved CRT display modes. The existing pinned Three.js r180 renders a presentation-only CanvasTexture through an original shader: scanlines, RGB phosphor mask, subtle neighbour glow and vignette. Curved mode maps pointer aim through the same warp; keyboard/touch controls and simulation models remain unchanged. WebGL failure falls back to native pixels. See [display contract](docs/CRT.md). No additional dependencies.
+
+## THE UNPRODUCTIVITY REVOLUTION™ (EZR-010 / v2.0.0 candidate)
+
+[![NETFLUKS arcade banner](assets/arcade-banner.svg)](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/)
+
+[Enter the arcade](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/) · [TEAM-KILLER™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/team-killer/) · [PENCIL PUSHER™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/arcade/pencil-pusher/)
+
+Original animated artwork, separate opt-in chip music, tick-driven pixel particles, local top-five victory rankings and printable fictional certificates. Empirical and Executive victories are never mixed. Browser storage is limited to anonymous game result tuples; it is local, editable, and not independent evidence. The existing games and CRT modes remain intact. See [collection contract](docs/COLLECTION.md).
