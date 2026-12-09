@@ -12,12 +12,12 @@ class Element {
 }
 function fixture(){
   const source={width:480,height:270},output=new Element(),select=new Element("crt"),status=new Element();
-  const calls={loads:0,renders:0,lost:false,fail:false};
+  const calls={loads:0,renders:0,successful:0,lost:false,internalLost:false,fail:false};
   class Renderer{
-    constructor(){this.debug={};}
+    constructor(){this.debug={};output.addEventListener("webglcontextlost",()=>{calls.internalLost=true;});output.addEventListener("webglcontextrestored",()=>{calls.internalLost=false;});}
     setPixelRatio(){}
     setSize(w,h){calls.size=[w,h];}
-    render(){calls.renders++;if(calls.fail)this.debug.onShaderError();}
+    render(){calls.renders++;if(calls.internalLost)return;if(calls.fail)this.debug.onShaderError();else calls.successful++;}
     getContext(){return {isContextLost:()=>calls.lost};}
   }
   class Texture{constructor(s){calls.source=s;}}
@@ -51,3 +51,12 @@ test("native selection during pending load remains native",async()=>{
 });
 
 test("two-times CRT output has alternating scanline intensity",()=>{expect(fragmentShader.includes("0.85+0.15*sin(6.2831853*uv.y*sourceSize.y)")).toBe(true);const scan=y=>0.85+0.15*Math.sin(6.2831853*y);expect(scan(.25)-scan(.75)).toBeGreaterThan(.29);});
+
+// A browser can perform a microtask checkpoint between native listener callbacks.
+test("paused CRT restores only after renderer internals are rebuilt",async()=>{
+  const f=fixture(),d=createCRTDisplay(f.options);await flush();
+  f.calls.lost=true;f.output.emit("webglcontextlost");expect(f.calls.internalLost).toBe(true);expect(f.output.hidden).toBe(true);
+  const before=f.calls.successful;f.calls.lost=false;
+  for(const fn of f.output.events.webglcontextrestored){fn({preventDefault(){}});await flush();}
+  expect(f.calls.internalLost).toBe(false);expect(f.calls.successful).toBe(before+1);expect(d.mode()).toBe("crt");expect(f.output.hidden).toBe(false);
+});

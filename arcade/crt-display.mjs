@@ -63,6 +63,10 @@ export function createCRTDisplay({source,output,select,status,loadThree=loadDefa
      const scene=new T.Scene(),camera=new T.Camera(),geometry=new T.PlaneGeometry(2,2);
      const quad=new T.Mesh(geometry,material);quad.frustumCulled=false;scene.add(quad);
      resources={renderer,texture,material,scene,camera,geometry};
+     // Three registers its restoration listener in the renderer constructor.
+     // Register after it, so the retained frame is drawn only after its synchronous rebuild.
+     output.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;dirty=true;raw("PIXEL / WEBGL CONTEXT LOST");});
+     output.addEventListener("webglcontextrestored",()=>{lost=false;dirty=true;render();});
      dirty=true;render();
    }catch{failed=true;raw("PIXEL / WEBGL UNAVAILABLE");}
    finally{initializing=false;}
@@ -72,9 +76,6 @@ export function createCRTDisplay({source,output,select,status,loadThree=loadDefa
    dirty=true;render();if(requested!=="pixel")void init();
  }
  select.addEventListener("change",choose);
- output.addEventListener("webglcontextlost",e=>{e.preventDefault();lost=true;dirty=true;raw("PIXEL / WEBGL CONTEXT LOST");});
- // Three installs its own restoration handler during construction. Defer until it has run.
- output.addEventListener("webglcontextrestored",()=>{lost=false;dirty=true;queueMicrotask(render);});
  choose();
  return Object.freeze({
    present(){dirty=true;render();},

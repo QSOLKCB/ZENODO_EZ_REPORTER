@@ -102,7 +102,10 @@ $("sound").addEventListener("click",async()=>{
   try{if(sound){sound=false;silence();}else{audio??=new AudioContext();await audio.resume();sound=audio.state==="running";}}
   catch{sound=false;}finally{audioPending=false;b.disabled=false;b.setAttribute("aria-pressed",String(sound));b.textContent=sound?"Sound on":"Sound off";}
 });
+const displaySelect=$("display-mode");
+displaySelect.addEventListener("focus",clearInputs);
 window.addEventListener("keydown",e=>{
+  if(e.target===displaySelect||e.target?.parentElement===displaySelect)return;
   if(!eligible()||!Object.hasOwn(controls,e.code)||e.ctrlKey||e.altKey||e.metaKey||(e.code==="Space"&&e.target instanceof HTMLButtonElement))return;
   e.preventDefault();keys.add(e.code);if(!e.repeat)pulses.add(controls[e.code]);
 });
