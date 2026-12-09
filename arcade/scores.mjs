@@ -15,6 +15,7 @@ export function resultFor(game,s){
    return validRecord(r)?r:null;
  }
  if(game==="pencil-pusher"&&s.status==="won"){
+   if(s.rewrites===0){const c=s.conditions;if(!c||c.goal!==8||c.credit!==0||c.missLimit!==4||c.speed!==2||c.preapproveBoss!==false)return null;}
    const r={category:s.rewrites>0?"executive":"empirical",ticks:s.tick,work:s.converted,errors:s.misses,rewrites:s.rewrites};
    return validRecord(r)?r:null;
  }

@@ -24,6 +24,7 @@ export function createCollection(game,get){
  print.addEventListener("click",()=>{if(last)window.print();});
  get("clear-rankings").addEventListener("click",()=>{store.clear();showRankings(get,store);});
  window.addEventListener("pageshow",()=>showRankings(get,store));
+ window.addEventListener("storage",()=>showRankings(get,store));
  showRankings(get,store);reset();
  return {reset,observe,sync:music.sync,paint(ctx,tick){for(const p of effects.sample(tick)){ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,p.size,p.size);}}};
 }

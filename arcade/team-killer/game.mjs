@@ -108,8 +108,9 @@ $("sound").addEventListener("click",async()=>{
 });
 const displaySelect=$("display-mode");
 displaySelect.addEventListener("focus",clearInputs);
+for(const id of ["music","clear-rankings","print-certificate"])$(id).addEventListener("focus",clearInputs);
 window.addEventListener("keydown",e=>{
-  if(e.target===displaySelect||e.target?.parentElement===displaySelect)return;
+  if(e.target===displaySelect||e.target?.parentElement===displaySelect||["music","clear-rankings","print-certificate"].some(id=>e.target===$(id)))return;
   if(!eligible()||!Object.hasOwn(controls,e.code)||e.ctrlKey||e.altKey||e.metaKey||(e.code==="Space"&&e.target instanceof HTMLButtonElement))return;
   e.preventDefault();keys.add(e.code);if(!e.repeat)pulses.add(controls[e.code]);
 });
