@@ -27,3 +27,12 @@ Open arcade/ and select PENCIL PUSHER™. Test original win, loss and reset; pau
 Authoring-time executed model checks: original-rules route wins at tick 1322 with eight conversions, three errors, eleven stamps and zero boss HP; repeated route matches. No-input route loses at tick 494 with four errors. Guaranteed Victory™ wins on the first resumed tick, zero conversions. Executed in JS isolate with pinned engine source and import/export wrappers; not native Bun or browser.
 
 No new dependencies, real reports, filesystem actions, remote services or release/tag changes.
+
+### Review-head evidence
+
+Runtime source head: `ab7d0f8be0398402dec208c8f93b5e8e8b43be68`; tree `7e5b74731073c5f3ea67b86a3603fa3132c16e52`.
+
+- All 37 committed test cases / 218 assertions executed successfully in a JS isolate using exact committed source, pinned engine modules, import/export wrappers and an assertion shim. Not native Bun.
+- 37 simulated DOM checks passed (23 element IDs plus UI/lifecycle checks): start, quick movement, pause, freeze, invalid input rejection, custom rewrite, guaranteed rewrite, explicit resume/win, reset, blur and context restoration. Not Chromium or actual Web Audio playback.
+- 29/29 existing engine, enterprise, calibration and robot game blobs preserved exactly.
+- Native Bun, offline Python verifier and physical browser playthrough remain NOT RUN here. No release qualification or tag change.
