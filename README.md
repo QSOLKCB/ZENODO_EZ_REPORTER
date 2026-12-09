@@ -31,7 +31,7 @@ We don't solve scientific disagreements. We eliminate the requirement to have th
 
 ## Architecture (actual edition)
 
-A static HTML/CSS/JavaScript site. Zero runtime dependencies. No cloud services, real reports, authentication, payments, analytics, or remote APIs. The fictional metrics and claims are jokes, not measurements.
+A static HTML/CSS/JavaScript site. One locally vendored runtime dependency (Three.js r180) for decorative WebGL only. No cloud services, real reports, authentication, payments, analytics, or remote APIs. The fictional metrics and claims are jokes, not measurements.
 
 ## Run the simulation
 
@@ -58,3 +58,7 @@ All papers, staff roles, prices, receipts and performance metrics are invented. 
 *Dedicated to the International Foundation for Baseless Academic Claims & Unsubstantiated Research Allegations™.*
 
 (Fictional foundation.)
+
+## Hyperscale Nothingness™ (EZR-002)
+
+A decorative Three.js r180 quantum core with orbiting rings, particles, a pause control, reduced-motion support, offscreen animation suspension and a CSS fallback. The report/appeal model is unchanged. No telemetry, CDN, network APIs or actual computation claims. The infrastructure metrics and console transcript are fictional. Upstream source and MIT licence: [vendor/three/PROVENANCE.md](vendor/three/PROVENANCE.md).
