@@ -31,3 +31,12 @@ Manual browser acceptance: open arcade/, launch TEAM-KILLER™, start, remove th
 ## Authoring-time model evidence
 
 The model was executed in a JavaScript isolate with the pinned source of the movement and range modules, using export/import wrappers. This is not a native Bun or browser execution. A control-only route won at tick 976 with five shield points, three support robots removed, twelve opposition robots defeated, 82 pulses and 20 hits; a repeated run reproduced the same state. A no-input route after removing the squad lost at tick 676 with zero shield. These are deterministic game-state observations, not performance benchmarks. The owner must qualify browser playability and the distributed release independently.
+
+### Review-head verification receipt
+
+Runtime source head: `71f1870d17cf84c1247bf7ff76a4cc18cee5598a`; tree `b427987566e60ef4bc7d2f9c71d25b87d9e33578`.
+
+- Executed all 28 committed test cases (173 assertions) in a JavaScript isolate using the exact pinned modules and committed source with import/export wrappers and a Bun-style assertion shim. PASS. This does not establish native Bun execution.
+- Executed the committed browser adapter against simulated DOM and animation-frame clock: 27 assertions (14 DOM IDs and 13 lifecycle/input/route checks). PASS. Covered quick touch aim/fire, quick keyboard movement/fire, pointer cancellation, blur, clean resume, context loss/restoration and restart. This is not real Chromium or Web Audio playback.
+- Verified 24/24 existing engine, application and calibration blobs unchanged from merged EZR-006.
+- Native Bun, Python offline vendor verifier and real-browser playthrough remain NOT RUN in this execution. No CI, native FPS or release qualification claimed.
