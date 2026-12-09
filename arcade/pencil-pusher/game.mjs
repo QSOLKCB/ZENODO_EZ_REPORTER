@@ -1,8 +1,10 @@
+import {createCRTDisplay} from "../crt-display.mjs";
 import {S,W,H,STAMP_Y,LANES,GUARANTEED,initialGame,start,pause,rewrite,stepGame,review} from "./model.mjs";
 import {FrameGate} from "../../vendor/vanillajs/modules/frame-gate/index.js";
 import {createSound2D} from "../../vendor/vanillajs/modules/audio2d/index.js";
 const $=id=>document.getElementById(id);
 const canvas=$("arena"),ctx=canvas.getContext("2d"),gate=new FrameGate();
+const crt=createCRTDisplay({source:canvas,output:$("crt-output"),select:$("display-mode"),status:$("display-status")});
 const keys=new Set(),pointers=new Map(),pulses=new Set();
 const bindings=Object.freeze({KeyA:"left",ArrowLeft:"left",KeyD:"right",ArrowRight:"right",Space:"stamp"});
 let state=initialGame(),raf=0,last=null,acc=0,lost=false,epoch=0,audio=null,sound=false,pending=false;
@@ -23,16 +25,16 @@ function label(s,x,y,color,size=10){ctx.fillStyle=color;ctx.font="bold "+size+"p
 function fileSprite(x,y,kind){const color=kind==="zip"?"#ffcb72":kind==="converted"?"#8df0a6":"#64f4e5";rect(x-19,y-13,38,26,"#080c15");rect(x-18,y-12,36,24,color);rect(x-15,y-9,30,18,"#283045");label(kind==="zip"?".ZIP":".MD",x,y+3,color);if(kind==="zip"){rect(x+13,y-8,2,12,color);rect(x+11,y-3,5,2,color);}}
 function paint(){
   rect(0,0,W,H,"#111728");
-  for(let i=0;i<LANES.length;i++){const x=LANES[i];rect(x-49,0,98,H,"#1c2437");for(let y=0;y<H;y+=16)rect(x-48,y,96,1,"#303a50");rect(x-49,0,2,H,"#555477");rect(x+47,0,2,H,"#555477");label("LANE "+(i+1),x,12,"#ada5c4",9);}
+  for(let i=0;i<LANES.length;i++){const x=LANES[i];rect(x-49,0,98,H,"#1c2437");for(let y=-16+(state.tick%16);y<H;y+=16){rect(x-48,y,96,2,"#303a50");rect(x-44,y+3,5,3,"#66728b");rect(x+39,y+3,5,3,"#66728b");}rect(x-49,0,2,H,"#555477");rect(x+47,0,2,H,"#555477");label("LANE "+(i+1),x,12,"#ada5c4",9);}
   const y=H-STAMP_Y;rect(0,y-1,W,2,"#ffcb72");label("APPROVAL LINE",W-62,y-5,"#ffcb72",8);
   for(const p of state.files)fileSprite(p.x/S,H-p.y/S,p.kind);
   if(state.phase==="boss"){rect(187,y-33,106,65,"#090e1a");rect(190,y-30,100,60,"#ffcb72");rect(194,y-26,92,52,"#30304a");label("ZIP OF .MD",240,y-8,"#ffcb72",13);label("APPROVALS: "+state.bossHP,240,y+11,"#fff",10);label("TIME "+Math.ceil(state.bossTime/60),240,44,"#ffcb72");}
-  const x=state.body.x/S;rect(x-5,y-15,10,30,"#f3ad59");rect(x-5,y-20,10,6,"#f7a5b2");rect(x-5,y+11,10,5,"#d7b48a");rect(x-2,y+16,4,5,"#20212c");if(state.cooldown){ctx.strokeStyle="#64f4e5";ctx.strokeRect(Math.round(x)-23,y-23,46,46);}
+  const x=state.body.x/S;rect(x-5,y-15,10,30,"#f3ad59");rect(x-5,y-20,10,6,"#f7a5b2");rect(x-3,y-14,2,24,"#ffe3a1");rect(x+3,y-14,2,24,"#ac633b");rect(x-5,y+11,10,5,"#d7b48a");rect(x-2,y+16,4,5,"#20212c");if(state.cooldown){ctx.strokeStyle="#64f4e5";ctx.strokeRect(Math.round(x)-23,y-23,46,46);}
   if(state.status==="won"||state.status==="lost"){rect(0,85,W,75,"#090d19");label(state.status==="won"?(state.rewrites?"EXECUTIVE VICTORY™":"SHIFT COMPLETE™"):"SHIFT FAILED™",W/2,119,state.status==="won"?"#64f4e5":"#ff809d",19);label(state.rewrites?"STARTING CONDITIONS REWRITTEN":"ORIGINAL CONDITIONS",W/2,142,"#ffcb72",10);}
 }
 function fillForm(){const c=state.conditions;$("goal").value=c.goal;$("start-credit").value=c.credit;$("miss-limit").value=c.missLimit;$("speed").value=c.speed;$("preapprove").checked=c.preapproveBoss;}
 function draw(){
- if(ctx&&!lost)gate.present({key:state.tick+":"+state.status+":"+state.rewrites,width:canvas.width,height:canvas.height,contextEpoch:epoch},paint);
+ if(ctx&&!lost&&gate.present({key:state.tick+":"+state.status+":"+state.rewrites,width:canvas.width,height:canvas.height,contextEpoch:epoch},paint))crt.present();
  const c=state.conditions;
  text("score",state.converted+" / "+c.goal);text("misses",state.misses+" / "+c.missLimit);text("credit",c.credit);text("rewrites",state.rewrites);text("stamps",state.stamps);text("protected",state.protected);text("boss",c.preapproveBoss?"PRE-APPROVED":state.bossHP);text("ticks",state.tick);text("review",review(state));
  text("run",!ctx||lost?"DISPLAY UNAVAILABLE":state.status.toUpperCase()+" / "+(state.rewrites?"REWRITTEN":"ORIGINAL"));

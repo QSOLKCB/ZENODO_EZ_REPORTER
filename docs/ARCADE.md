@@ -32,7 +32,7 @@ uv run --no-project python -m http.server 8000 --bind 127.0.0.1
 | EZR-006 | v1.1.0 | Cabinet, engine pins, calibration |
 | EZR-007 | v1.2.0 | Fictional robot combat cartridge (implemented candidate) |
 | EZR-008 | v1.3.0 | Fictional archive conveyor cartridge (implemented candidate) |
-| EZR-009 | v1.4.0 | Arcade audio and presentation polish |
+| EZR-009 | v1.4.0 | Three.js CRT presentation polish (candidate); broader audio/attract/high-score work deferred |
 | EZR-010 | v2.0.0 | Collection release |
 
 Release and merge require owner approval. Browser and Bun execution must be recorded separately from static checks.
