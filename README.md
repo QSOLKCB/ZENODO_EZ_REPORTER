@@ -1,72 +1,160 @@
-![ZENODO EZ REPORTER — fictional enterprise satire](assets/banner.svg)
+[![ZENODO EZ REPORTER — fictional enterprise satire](assets/banner.svg)](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)
 
 # ZENODO_EZ_REPORTER™
 
 **Disrupting Discovery. Scaling Silence. Democratising Deletion.**
 
-> Unofficial parody. This fictional simulator is not affiliated with Zenodo or any actual repository. It sends no reports, collects no information and makes no claims about real individuals or events.
+**[Launch the live enterprise platform →](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)**
+
+[Dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard) · [Solutions](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#features) · [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) · [Infrastructure](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#hyperscale) · [NETFLUKS™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) · [Pricing](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#pricing)
+
+> **Unofficial fictional parody.** Not affiliated with Zenodo, CERN or any actual repository. No real reports are submitted, no real research is removed, no personal information is collected by the application, and no real purchases are possible. All characters, papers, prices, statistics and corporate claims are invented.
+
+## The future of Nothing-as-a-Service™
 
 At ZENODO_EZ_REPORTER™, we believe the future of open science lies not in making knowledge more accessible, but in making its inaccessibility more scalable.
 
+Introducing Artificial Administrative Intelligence™: our AI-powered, quantum-ready, blockchain-adjacent enterprise platform for the simulated elimination of unnecessary intellectual availability.
+
 We don't solve scientific disagreements. We eliminate the requirement to have them. In simulation.
 
-## Introducing Enterprise Ultra AI™
+**Series F imaginary funding. 437% fabricated executive confidence. Zero actual administrative authority.**
 
-| Patent-pending nonsense | Value proposition |
+## The enterprise experience
+
+| Proprietary technology™ | Revolutionary capability |
 | --- | --- |
-| PeerDelete™ | Eight imaginary publications, one imaginary administrative decision. |
-| MotiveGPT™ | Generates an executive summary before the investigation begins. |
-| SchrödingerClick™ | The button was both clicked and not clicked until a committee observes it. |
-| AllegedlyShield™ | Automated disclaimer orchestration. Not legal protection. |
+| PeerDelete™ | One simulated report hides eight invented publications. |
 | AppealLoop™ | Your appeal is important to our appeal queue. |
+| MotiveGPT™ | Executive summaries before investigations. A fictional marketing concept. |
+| SchrödingerClick™ | Both clicked and unclicked until observed by a committee. |
+| AllegedlyShield™ | Disclaimer orchestration. Not legal protection. |
 | TrustMeBro™ | Verification without the inconvenience of verification. |
 | PencilPusher Pro™ | Industrial-scale rubber stamping. |
 | AccountabilityVPN™ | Responsibility routed through seventeen imaginary departments. |
-| ProofOfDeletion™ | Blockchain consensus with nothing left to agree on. |
+| PassiveAggressionGPT™ | 24 prewritten statements across four fictional departments. |
+| Professional Politeness Engine™ | Maximum courtesy, minimum substance. |
+| Perpetual Nothingness™ | Hardware-accelerated decorative quantum core. |
+| NETFLUKS™ | Seven-scene caption-led scientific mockumentary. |
+| ProofOfDeletion™ | Fictional blockchain consensus with nothing left to agree on. |
 | DOI-404™ | Fictional identifiers with exciting availability characteristics. |
 
-## Architecture (marketing edition)
+The named technologies are satirical branding, not claims of implemented AI, blockchain, quantum computing or actual moderation services.
 
-47 microservices. 19 Kubernetes clusters. 83 containers. 14,892 dependencies. Quantum-ready. AI-first. Blockchain-adjacent.
+## Executive demonstration protocol™
 
-## Architecture (actual edition)
+1. Open the [live dashboard](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#dashboard).
+2. Report any of the eight invented research papers.
+3. Observe simulated collateral deletion and the administrative receipt.
+4. Submit an appeal to receive a prewritten courtesy message.
+5. Restore the simulation to bring all eight papers back.
+6. Visit [Diplomacy™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#diplomacy) to generate more corporate statements.
+7. Visit [NETFLUKS™](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) for the mockumentary.
 
-A static HTML/CSS/JavaScript site. One locally vendored runtime dependency (Three.js r180) for decorative WebGL only. No cloud services, real reports, authentication, payments, analytics, or remote APIs. The fictional metrics and claims are jokes, not measurements.
+All state is local to the page and resets on reload. No account, payment details, input about real people or external report service is involved.
 
-## Run the simulation
+## Our independently unverified enterprise architecture
 
-Open a terminal in the repository:
+| Resource | Marketing edition™ |
+| --- | ---: |
+| Imaginary microservices | 47 |
+| Imaginary Kubernetes clusters | 19 |
+| Imaginary containers | 83 |
+| Imaginary dependencies | 14,892 |
+| Fabricated executive confidence | 437% |
+| Actual AI inference | 0 |
+| Actual reports submitted | 0 |
+
+*All invented quantities are jokes, not measurements. The only actual 3D processing is decorative rendering.*
+
+### Actual architecture (classified as disappointingly simple)
+
+Static HTML, CSS and JavaScript, plus one locally vendored dependency: Three.js r180 (MIT). No package manager, build step, CDN, analytics, authentication, payment system or remote application API is required. The site is served by GitHub Pages; a local copy can run offline.
+
+The quantum core contains a rotating wireframe, four orbital rings and 480 seeded decorative particles. It animates automatically in the active page, including when scrolled out of view. Reduced-motion preferences, hidden-tab suspension and a static WebGL fallback are retained. There is no manual pause button.
+
+Upstream version and licence: [Three.js provenance](vendor/three/PROVENANCE.md).
+
+## NETFLUKS™ ORIGINALS
+
+**Schrödinger's Report Button — An Allegedly Scientific Investigation**
+
+[Enter the theatre](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/#theatre) or read the [production script](docs/MOCKUMENTARY.md).
+
+Seven scenes: The Opening, The Experiment, The Pencil Pusher Effect, The Selective Compliance Paradox, The Appeals Department, The Grand Unified Excuse and The Conclusion. The current presentation is caption-led, not a rendered video.
+
+## Run locally
 
 ```bash
+git clone https://github.com/QSOLKCB/ZENODO_EZ_REPORTER.git
+cd ZENODO_EZ_REPORTER
 uv run --no-project python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit http://127.0.0.1:8000. Use the dashboard, report an invented paper, appeal and restore the simulation. Visit the NETFLUKS™ theatre for the caption-led mockumentary.
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/). Alternatively, use `python3 -m http.server 8000 --bind 127.0.0.1` if Python is already installed. No dependency installation is required to serve the site.
+
+To update an existing clone:
+
+```bash
+git switch main
+git pull --ff-only origin main
+bun test
+```
+
+### Decorative core troubleshooting
+
+If the core renders but does not rotate, check the status underneath it. A reduced-motion status means that the browser is honouring an accessibility preference. To inspect the preference, run this read-only expression in the browser console:
+
+```js
+matchMedia("(prefers-reduced-motion: reduce)").matches
+```
+
+On GNOME, the corresponding system setting can be inspected with:
+
+```bash
+gsettings get org.gnome.desktop.interface enable-animations
+```
+
+If you prefer desktop animations, enable them through your own accessibility settings. This is a system-wide preference, not a site requirement. If WebGL is unavailable, the page displays a static fallback and the report simulation remains independent of the 3D core.
+
+## Tests & deployment
 
 ```bash
 bun test
 ```
 
-The script is in [docs/MOCKUMENTARY.md](docs/MOCKUMENTARY.md). GitHub Pages can serve the root of the default branch if enabled by the repository owner.
+The Bun suites cover the simulated report, appeal and restore model, theatre data and the corporate statement selector. Tests do not imply browser/WebGL coverage.
 
-## Fiction policy
+GitHub Pages uses **Deploy from a branch → main → / (root)** with `.nojekyll`. No custom build workflow is required.
 
-All papers, staff roles, prices, receipts and performance metrics are invented. Do not use this project to identify, impersonate, accuse or target real people. Nothing in this project is a real reporting or moderation service. No real records are deleted.
+- [Live site](https://qsolkcb.github.io/ZENODO_EZ_REPORTER/)
+- [Repository Actions](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/actions)
+- [Pull requests](https://github.com/QSOLKCB/ZENODO_EZ_REPORTER/pulls)
 
-**ISO 9001-ish. Accountability sold separately. Allegedly.**
+## Enterprise milestones
+
+| Milestone | Delivery |
+| --- | --- |
+| EZR-001 — Enterprise Ultra AI™ | Interactive fictional dashboard, theatre and banner. |
+| EZR-002 — Hyperscale Nothingness™ | Three.js core and infrastructure theatre. |
+| EZR-003 — Enterprise Diplomatic Intelligence™ | Corporate statement console, receipts and testimonials. |
+| EZR-004 — Perpetual Nothingness™ | Automatic decorative animation with no manual controls. |
+| EZR-005 — Global Launch Documentation™ | Live demo links, feature guide and operational documentation. |
+
+## Fiction policy & licence
+
+Satire targets fictional bureaucracy, administrative incentives and enterprise hype, not identifiable individuals. Do not use this project to identify, impersonate, accuse or target real people. The application is not a reporting service and is not affiliated with any actual research repository.
+
+See [LICENSE](LICENSE) for the repository licence and [the vendored Three.js licence](vendor/three/LICENSE) for its separately licensed dependency.
+
+---
 
 *Dedicated to the International Foundation for Baseless Academic Claims & Unsubstantiated Research Allegations™.*
 
-(Fictional foundation.)
+*(Fictional foundation.)*
 
-## Hyperscale Nothingness™ (EZR-002)
+**ISO 9001-ish. Accountability sold separately.**
 
-A decorative Three.js r180 quantum core with orbiting rings, particles, automatic continuous animation in the active page (including when scrolled out of view), reduced-motion support, hidden-tab suspension and a CSS fallback. The report/appeal model is unchanged. No telemetry, CDN, network APIs or actual computation claims. The infrastructure metrics and console transcript are fictional. Upstream source and MIT licence: [vendor/three/PROVENANCE.md](vendor/three/PROVENANCE.md).
+**Nothing-as-a-Service™ — working tirelessly to achieve absolutely nothing.**
 
-## PassiveAggressionGPT™ (EZR-003)
-
-Enterprise Diplomatic Intelligence™ delivers prewritten corporate satire through four fictional departments: executive communications, support, appeals and sales. Select a department, cycle its statements, or reset the console. Simulated receipts and appeals gain a separate courtesy message; the report state machine is unchanged. Fictional testimonials are explicitly labelled. No AI inference, free-text inputs, real targets, network calls or data collection.
-
-## Perpetual Nothingness™ (EZR-004)
-
-The decorative core starts automatically and has no play/pause button. It continues rendering while the page is visible, even when scrolled offscreen. Browser background suspension, the system reduced-motion preference and a static WebGL fallback are retained. It does not perform AI inference or affect the report simulation.
+*Allegedly.*
