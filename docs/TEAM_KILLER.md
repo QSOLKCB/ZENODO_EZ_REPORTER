@@ -4,7 +4,7 @@ A fictional robot arcade game. No real people, identifiable likenesses, real-wor
 
 ## Game contract
 
-- The cabinet launches the standalone project-relative `arcade/team-killer/` page. Calibration remains unchanged; PENCIL PUSHER™ remains a nonlaunchable concept.
+- The cabinet launches the standalone project-relative `arcade/team-killer/` page. Calibration remains unchanged; At EZR-007, PENCIL PUSHER™ was a nonlaunchable concept; EZR-008 adds its separate cartridge.
 - Start is explicit. Phase I begins with a cyan player and three stationary amber support robots; remove all three with energy pulses to advance. No enemies or player damage in this phase.
 - Phase II consists of three waves containing 3, 4 and 5 red opposition robots. Each has a 60-tick warning during which movement is permitted but fire and enemy actions are blocked. Projectiles are discarded at transitions. Third-wave robots take two hits; previous robots take one.
 - The player has five shield points. Enemy contact within 16 pixels removes one shield point, followed by 60 ticks of invulnerability. The player can move away; no real-world physics is represented.

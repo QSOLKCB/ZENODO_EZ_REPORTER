@@ -4,7 +4,7 @@
 
 Seven activations of the decorative core's native button open the local arcade page. Pointer, keyboard (Enter/Space) and direct navigation to arcade/ are supported. No time window, persistent unlock or authentication. Reload resets the count. The report simulation, diplomacy and Three.js animation are unchanged. The arcade is an Easter egg, not a security boundary.
 
-The cabinet has a playable engine calibration demo and the TEAM-KILLER™ fictional robot combat cartridge. PENCIL PUSHER™ remains an unavailable concept. No real people, likenesses, archives or reporting services are represented. See [TEAM-KILLER™ contract](TEAM_KILLER.md).
+The cabinet has a playable engine calibration demo and the TEAM-KILLER™ fictional robot combat cartridge. PENCIL PUSHER™ is a playable fictional conveyor cartridge with a paused starting-condition editor. No real people, likenesses, archives or reporting services are represented. See [TEAM-KILLER™ contract](TEAM_KILLER.md).
 
 ## Engine admission
 
@@ -21,7 +21,7 @@ uv run --no-project python -m http.server 8000 --bind 127.0.0.1
 ```
 
 1. At the root, click the decorative core six times; stay on the root. Seventh activation opens arcade/. Repeat via keyboard and direct navigation. No network beyond local asset delivery.
-2. Select Quantum Calibration. Collect five beacons with the cyan cursor, using WASD/arrows or held directional buttons. Status becomes CALIBRATION COMPLETE™. Restart returns to zero; exit returns to the cabinet; the PENCIL PUSHER™ concept cannot launch. TEAM-KILLER™ opens its independent local page.
+2. Select Quantum Calibration. Collect five beacons with the cyan cursor, using WASD/arrows or held directional buttons. Status becomes CALIBRATION COMPLETE™. Restart returns to zero; exit returns to the cabinet; TEAM-KILLER™ and PENCIL PUSHER™ open their independent local pages.
 3. Blur/restore, hide/show the tab, test pointer release/cancel, enable/disable audio, and test the GitHub Pages project-relative URL.
 4. Confirm the root simulated report/appeal/restore, diplomacy console and theatre remain intact. Browser smoke is not established by unit tests.
 
@@ -31,7 +31,7 @@ uv run --no-project python -m http.server 8000 --bind 127.0.0.1
 | --- | --- | --- |
 | EZR-006 | v1.1.0 | Cabinet, engine pins, calibration |
 | EZR-007 | v1.2.0 | Fictional robot combat cartridge (implemented candidate) |
-| EZR-008 | v1.3.0 | Fictional archive conveyor cartridge |
+| EZR-008 | v1.3.0 | Fictional archive conveyor cartridge (implemented candidate) |
 | EZR-009 | v1.4.0 | Arcade audio and presentation polish |
 | EZR-010 | v2.0.0 | Collection release |
 
